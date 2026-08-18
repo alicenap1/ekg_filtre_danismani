@@ -1,0 +1,52 @@
+EKG GURULTU FILTRELEME DANISMANI - OZET RAPOR
+============================================================
+Egitim kaydi sayisi      : 480
+Ortam sayisi             : 8
+Farkli en-iyi yontem     : 9
+Secilen agac derinligi   : 2
+
+IC ICE CAPRAZ DOGRULAMA (5 kat, yansiz):
+  Dogruluk               : 0.485
+  Pratik isabet (<=0.5dB): 0.773
+  Ortalama pismanlik     : 0.478 dB
+  1 dB ustu hata orani   : 13.8%
+  Kat basina secilen derinlik: [3, 2, 2, 3, 2]
+
+SABIT DERINLIKTE CAPRAZ DOGRULAMA (karsilastirma icin; derinlik ayni
+katlarda secildigi icin secim yanliligi tasir, manset rakam degildir):
+  Dogruluk               : 0.483
+  Pratik isabet (<=0.5dB): 0.779
+  Ortalama pismanlik     : 0.456 dB
+  1 dB ustu hata orani   : 12.5%
+
+STRATEJI KARSILASTIRMASI (ortalama pismanlik, dB):
+  Karar agaci (CV)              0.456
+  Uzman kurallari               0.952
+  Sabit: bant_gecirgen          2.815
+  Sabit: bant_gecirgen_notch    1.961
+  Sabit: medyan_notch           1.567
+  Kahin                         0.000
+
+ORTAM BASINA EN IYI YONTEM:
+  ambulans_nakil               rls_bant_gecirgen (50), bant_gecirgen (4), medyan_taban_cizgisi (4), bant_gecirgen_notch (2)
+  ameliyathane_elektrokoter    bant_gecirgen_notch (23), medyan_notch (19), rls_bant_gecirgen (16), bant_gecirgen (2)
+  efor_testi                   bant_gecirgen (33), medyan_taban_cizgisi (12), bant_gecirgen_notch (10), medyan_notch (3), medyan_wavelet (1), medyan_wavelet_dongusel (1)
+  ev_tipi_tek_kanal            bant_gecirgen (41), medyan_taban_cizgisi (19)
+  giyilebilir_kuru_elektrot    rls_bant_gecirgen (35), bant_gecirgen (17), medyan_taban_cizgisi (7), medyan_wavelet_dongusel (1)
+  holter_ayaktan               bant_gecirgen (36), medyan_taban_cizgisi (24)
+  klinik_dinlenme              rls_bant_gecirgen (27), bant_gecirgen_notch (20), medyan_notch (9), rls (4)
+  yogun_bakim                  rls_bant_gecirgen (25), bant_gecirgen_notch (16), medyan_notch (10), rls (8), nlms (1)
+
+OZNITELIK ONEMLERI:
+  referans_korelasyon          0.619
+  referans_sebeke_orani        0.272
+  spektral_duzluk              0.110
+
+KARAR KURALLARI:
+referans_korelasyon <= 0.3605 ?
+  EVET: spektral_duzluk <= 0.03861 ?
+    EVET: => medyan_taban_cizgisi (n=32, saflik=66%)
+    HAYIR: => bant_gecirgen (n=103, saflik=73%)
+  HAYIR: referans_sebeke_orani <= 0.02837 ?
+    EVET: => rls_bant_gecirgen (n=112, saflik=71%)
+    HAYIR: => bant_gecirgen_notch (n=233, saflik=29%)

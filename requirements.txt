@@ -1,0 +1,10 @@
+# Ek makine ogrenmesi kutuphanesi gerekmez: karar agaci, dalgacik donusumu ve
+# adaptif filtreler bu projede yazilmistir.
+numpy>=1.24
+scipy>=1.10
+pandas>=2.0
+matplotlib>=3.7
+
+# scipy.datasets.electrocardiogram (gercek EKG dogrulamasi) pooch ile veri ceker;
+# betikler/gercek_ekg_dogrula.py ve tavsiye_et.py --gercek-ekg icin gereklidir.
+pooch>=1.7

@@ -1,0 +1,64 @@
+{
+  "derinlik_taramasi": [
+    {
+      "maks_derinlik": 2,
+      "dogruluk": 0.48333333333333334,
+      "ortalama_pismanlik_db": 0.4558344770833333
+    },
+    {
+      "maks_derinlik": 3,
+      "dogruluk": 0.4875,
+      "ortalama_pismanlik_db": 0.482207375
+    },
+    {
+      "maks_derinlik": 4,
+      "dogruluk": 0.5208333333333334,
+      "ortalama_pismanlik_db": 0.46130683333333333
+    },
+    {
+      "maks_derinlik": 5,
+      "dogruluk": 0.5229166666666667,
+      "ortalama_pismanlik_db": 0.5730742895833333
+    },
+    {
+      "maks_derinlik": 6,
+      "dogruluk": 0.5541666666666667,
+      "ortalama_pismanlik_db": 0.5847768520833333
+    },
+    {
+      "maks_derinlik": 8,
+      "dogruluk": 0.525,
+      "ortalama_pismanlik_db": 0.6039743020833332
+    }
+  ],
+  "kayit_sayisi": 480,
+  "ic_ice_capraz_dogrulama": {
+    "dogruluk": 0.48541666666666666,
+    "pratik_isabet": 0.7729166666666667,
+    "ortalama_pismanlik_db": 0.477845075,
+    "medyan_pismanlik_db": 0.0,
+    "kotu_secim_orani": 0.1375,
+    "kat_derinlikleri": [
+      3,
+      2,
+      2,
+      3,
+      2
+    ]
+  },
+  "capraz_dogrulama": {
+    "dogruluk": 0.48333333333333334,
+    "pratik_isabet": 0.7791666666666667,
+    "ortalama_pismanlik_db": 0.4558344770833333,
+    "medyan_pismanlik_db": 0.0,
+    "kotu_secim_orani": 0.125,
+    "not": "derinlik ayni katlarda secildi; secim yanliligi tasir"
+  },
+  "kural_tabanli": {
+    "dogruluk": 0.22291666666666668,
+    "ortalama_pismanlik_db": 0.9519885916666667,
+    "pratik_isabet": 0.6166666666666667
+  },
+  "secilen_derinlik": 2,
+  "ortam_siniflandirici_dogrulugu": 0.9270833333333334
+}

@@ -1,0 +1,7 @@
+referans_korelasyon <= 0.3605 ?
+  EVET: spektral_duzluk <= 0.03861 ?
+    EVET: => medyan_taban_cizgisi (n=32, saflik=66%)
+    HAYIR: => bant_gecirgen (n=103, saflik=73%)
+  HAYIR: referans_sebeke_orani <= 0.02837 ?
+    EVET: => rls_bant_gecirgen (n=112, saflik=71%)
+    HAYIR: => bant_gecirgen_notch (n=233, saflik=29%)

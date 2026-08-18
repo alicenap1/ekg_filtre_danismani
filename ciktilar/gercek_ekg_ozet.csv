@@ -1,0 +1,6 @@
+,dogruluk,ortalama_pismanlik_db,medyan_pismanlik_db,kotu_secim_orani,pratik_isabet,gecersiz_tahmin_orani
+Karar agaci,0.5938,0.2470,0.0000,0.0750,0.8375,0.0000
+Uzman kurallari,0.3250,0.7241,0.0194,0.2250,0.6750,0.0000
+Sabit: bant_gecirgen,0.3125,2.4327,1.1906,0.5500,0.3125,0.0000
+Sabit: bant_gecirgen_notch,0.1375,1.6650,0.7681,0.4250,0.4500,0.0000
+Sabit: medyan_notch,0.0437,2.5269,1.6719,0.5750,0.2375,0.0000
