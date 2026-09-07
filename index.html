@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="EKG sinyalini yükleyin, gürültü filtrelerini karşılaştırın ve seçili pencereyi indirin.">
+  <title>EKG Filtre Danışmanı</title>
+  <link rel="stylesheet" href="./static/app.css">
+  <script src="./static/app.js" defer></script>
+</head>
+<body>
+<header class="topbar">
+  <div class="brand"><span class="mark" aria-hidden="true">∿</span><div><h1>EKG Filtre Danışmanı</h1><span class="subtitle">Sinyal analizi ve filtre karşılaştırması</span></div></div>
+  <span class="local"><span aria-hidden="true">●</span> Yerel çalışma</span>
+</header>
+<main class="workspace">
+  <section id="connectionNotice" class="panel connection-notice" role="alert" hidden>
+    <h2>Analiz için yerel uygulamayı aç</h2>
+    <p>Bu sayfa dosya önizlemesi olarak açılmış. EKG analizini çalışan yerel uygulama üzerinden yapabilirsin.</p>
+    <a class="primary launch-link" href="http://127.0.0.1:8000/">EKG uygulamasını aç</a>
+    <p class="muted">Adres açılmıyorsa proje klasöründe <code>./baslat.sh</code> komutuyla uygulamayı başlat.</p>
+  </section>
+  <aside class="panel controls">
+    <h2>Ölçümü hazırla</h2>
+    <p class="muted">CSV veya TXT · En fazla 8 MB<br>Virgül, noktalı virgül veya sekme ayracı</p>
+    <form id="uploadForm">
+      <label for="fileInput">EKG dosyası</label>
+      <input type="file" id="fileInput" accept=".csv,.txt">
+      <p id="fileName" class="file-note">Henüz dosya seçilmedi.</p>
+      <button id="demoBtn" class="secondary full" type="button">Örnek EKG ile dene</button>
+      <fieldset id="mapping" disabled>
+        <legend>Kanallar ve ölçüm</legend>
+        <label for="ecgColumn">EKG sütunu</label><select id="ecgColumn" required><option value="">Önce dosya seçin</option></select>
+        <label for="timeColumn">Zaman sütunu <span class="muted">(saniye)</span></label><select id="timeColumn"><option value="-1">Yok</option></select>
+        <div class="two-fields"><div><label for="fsInput">Örnekleme (Hz)</label><input id="fsInput" type="number" min="100" max="2000" step="any" value="250" required></div><div><label for="unitInput">EKG birimi</label><select id="unitInput"><option value="mV">mV</option><option value="uV">µV</option><option value="V">V</option><option value="a.u.">Bilinmiyor / a.u.</option></select></div></div>
+        <label for="refType">Gürültü referansı</label><select id="refType"><option value="yok">Yok — tek EKG kanalı</option><option value="sebeke">Şebeke sensörü</option><option value="hareket">Hareket / ivme sensörü</option></select>
+        <div id="refFields" hidden><label for="refColumn">Referans sütunu</label><select id="refColumn"><option value="-1">Sütun seçin</option></select><p class="muted">Aynı örnekleme hızında, eşzamanlı gürültü sensörü olmalı. İkinci EKG derivasyonunu seçmeyin.</p></div>
+        <label for="startInput">Analiz başlangıcı (saniye)</label><input id="startInput" type="number" value="0" min="0" step="any" required>
+        <p id="durationNote" class="muted">Her analiz 10 saniyelik bir pencereyi işler.</p>
+      </fieldset>
+      <button id="analyzeBtn" class="primary full" type="submit" disabled>Analiz et</button>
+    </form>
+    <p id="status" role="status" class="status">Analiz için önce dosya seç veya örnek EKG'yi aç.</p>
+    <p id="error" role="alert" class="error" hidden></p>
+    <p class="privacy">Sinyal bu makinede işlenir. İnternet bağlantısı gerekmez.</p>
+  </aside>
+  <section class="analysis" aria-label="Analiz alanı">
+    <section id="emptyState" class="panel empty-state">
+      <span class="eyebrow">ÇALIŞMA ALANI</span><h2>Ölçümden filtre sonucuna</h2>
+      <p>Dosyanı seç, sütunları doğrula ve sinyalin nasıl değiştiğini aynı grafik üzerinde incele.</p>
+      <div class="steps"><div><b>01</b><span>Kanalları seç</span></div><div><b>02</b><span>Filtreleri karşılaştır</span></div><div><b>03</b><span>Pencereyi indir</span></div></div>
+      <p class="muted">Başlamak için soldaki örnek EKG'yi de kullanabilirsin.</p>
+    </section>
+    <details id="previewPanel" class="panel preview" hidden open><summary>Dosya önizlemesi <span id="previewCount" class="muted"></span></summary><div class="table-scroll"><table id="previewTable"><thead></thead><tbody></tbody></table></div><p class="muted">Eksik veya sayısal olmayan değerler “—” olarak gösterilir. Seçtiğin kanalda bu değerler varsa analiz durdurulur.</p></details>
+    <div id="results" hidden>
+      <section class="result-summary panel"><div><span class="eyebrow">UYGULANAN FİLTRE</span><h2 id="filterName"></h2><p id="filterDesc" class="muted"></p><p id="decisionNote"></p></div><div class="result-meta"><span id="windowMeta"></span><span id="modelMeta" class="muted"></span></div></section>
+      <section class="panel signal-panel">
+        <div class="section-top"><h2>Ham ve filtreli EKG</h2><div class="legend"><span class="raw-dot">Ham</span><span class="filtered-dot">Filtreli</span></div></div>
+        <div class="chart-toolbar"><label for="zoomInput">Görünüm</label><select id="zoomInput"><option value="10">10 saniye</option><option value="5">5 saniye</option><option value="2">2 saniye</option></select><label for="panInput">Kaydır</label><input id="panInput" type="range" min="0" max="0" value="0" step="0.1" disabled><output id="viewRange"></output></div>
+        <canvas id="signalChart" role="img" aria-label="Ham ve filtreli EKG karşılaştırması"></canvas>
+        <div class="export-row"><button id="csvBtn" class="secondary" type="button">Seçili pencereyi indir · CSV</button><button id="reportBtn" class="text-button" type="button">Analiz kaydını indir · JSON</button></div>
+      </section>
+      <div class="detail-grid">
+        <section class="panel"><h2>Frekans içeriği</h2><p class="muted">Güç spektrumu · ham ve filtreli</p><canvas id="spectrumChart" role="img" aria-label="Filtre öncesi ve sonrası güç spektrumu"></canvas></section>
+        <section class="panel"><h2>Yöntem karşılaştırması</h2><label for="methodInput">Uygulanacak yöntem</label><select id="methodInput"><option value="otomatik">Danışman seçsin</option></select><p id="scoreNote" class="muted"></p><div class="table-scroll"><table><thead><tr><th>Yöntem</th><th id="scoreHeader">Beklenen kazanç</th></tr></thead><tbody id="alternatives"></tbody></table></div></section>
+      </div>
+      <section class="panel rationale"><h2>Kararın dayanağı</h2><ul id="rationale"></ul><details><summary>Ortam modelinin bağlamı</summary><p id="environment"></p></details><div class="notices"><ul id="warnings"></ul></div></section>
+    </div>
+    <footer class="page-foot"><span>Çevrimdışı sinyal işleme · Tanı amacıyla doğrulanmamıştır.</span><span id="versionLabel">Model bilgisi yükleniyor…</span></footer>
+  </section>
+</main>
+</body>
+</html>

@@ -1,0 +1,316 @@
+{
+  "agac": {
+    "oznitelik_adlari": [
+      "taban_cizgisi_orani",
+      "sebeke_orani",
+      "sebeke_harmonik_orani",
+      "sebeke_frekansi",
+      "yuksek_frekans_orani",
+      "qrs_bandi_orani",
+      "spektral_duzluk",
+      "spektral_kenar_orani",
+      "impulsivite",
+      "duragansizlik",
+      "taban_kayma_orani",
+      "tahmini_snr_db",
+      "kalp_hizi_bpm",
+      "qrs_belirginligi",
+      "sifir_gecis_orani",
+      "referans_var",
+      "referans_korelasyon",
+      "referans_sebeke_orani",
+      "ornekleme_frekansi"
+    ],
+    "maks_derinlik": 2,
+    "min_yaprak_ornegi": 5,
+    "siniflar": [
+      "bant_gecirgen",
+      "bant_gecirgen_notch",
+      "medyan_notch",
+      "medyan_taban_cizgisi",
+      "medyan_wavelet",
+      "medyan_wavelet_dongusel",
+      "nlms",
+      "rls",
+      "rls_bant_gecirgen"
+    ],
+    "oznitelik_onemleri": {
+      "taban_cizgisi_orani": 0.0,
+      "sebeke_orani": 0.0,
+      "sebeke_harmonik_orani": 0.0,
+      "sebeke_frekansi": 0.0,
+      "yuksek_frekans_orani": 0.0,
+      "qrs_bandi_orani": 0.0,
+      "spektral_duzluk": 0.10958699344747491,
+      "spektral_kenar_orani": 0.0,
+      "impulsivite": 0.0,
+      "duragansizlik": 0.0,
+      "taban_kayma_orani": 0.0,
+      "tahmini_snr_db": 0.0,
+      "kalp_hizi_bpm": 0.0,
+      "qrs_belirginligi": 0.0,
+      "sifir_gecis_orani": 0.0,
+      "referans_var": 0.0,
+      "referans_korelasyon": 0.6188140642330613,
+      "referans_sebeke_orani": 0.27159894231946385,
+      "ornekleme_frekansi": 0.0
+    },
+    "kok": {
+      "tahmin": "rls_bant_gecirgen",
+      "dagilim": {
+        "bant_gecirgen": 133,
+        "bant_gecirgen_notch": 71,
+        "medyan_notch": 41,
+        "medyan_taban_cizgisi": 66,
+        "medyan_wavelet": 1,
+        "medyan_wavelet_dongusel": 2,
+        "nlms": 1,
+        "rls": 12,
+        "rls_bant_gecirgen": 153
+      },
+      "ornek_sayisi": 480,
+      "safsizlik": 0.772890625,
+      "oznitelik_indeksi": 16,
+      "oznitelik_adi": "referans_korelasyon",
+      "esik": 0.3604553870967742,
+      "sol": {
+        "tahmin": "bant_gecirgen",
+        "dagilim": {
+          "bant_gecirgen": 85,
+          "bant_gecirgen_notch": 1,
+          "medyan_taban_cizgisi": 44,
+          "rls_bant_gecirgen": 5
+        },
+        "ornek_sayisi": 135,
+        "safsizlik": 0.4959122085048011,
+        "oznitelik_indeksi": 6,
+        "oznitelik_adi": "spektral_duzluk",
+        "esik": 0.038610806451612904,
+        "sol": {
+          "tahmin": "medyan_taban_cizgisi",
+          "dagilim": {
+            "bant_gecirgen": 10,
+            "bant_gecirgen_notch": 1,
+            "medyan_taban_cizgisi": 21
+          },
+          "ornek_sayisi": 32,
+          "safsizlik": 0.470703125
+        },
+        "sag": {
+          "tahmin": "bant_gecirgen",
+          "dagilim": {
+            "bant_gecirgen": 75,
+            "medyan_taban_cizgisi": 23,
+            "rls_bant_gecirgen": 5
+          },
+          "ornek_sayisi": 103,
+          "safsizlik": 0.4175699877462532
+        }
+      },
+      "sag": {
+        "tahmin": "rls_bant_gecirgen",
+        "dagilim": {
+          "bant_gecirgen": 48,
+          "bant_gecirgen_notch": 70,
+          "medyan_notch": 41,
+          "medyan_taban_cizgisi": 22,
+          "medyan_wavelet": 1,
+          "medyan_wavelet_dongusel": 2,
+          "nlms": 1,
+          "rls": 12,
+          "rls_bant_gecirgen": 148
+        },
+        "ornek_sayisi": 345,
+        "safsizlik": 0.7359966393614787,
+        "oznitelik_indeksi": 17,
+        "oznitelik_adi": "referans_sebeke_orani",
+        "esik": 0.028367758064516073,
+        "sol": {
+          "tahmin": "rls_bant_gecirgen",
+          "dagilim": {
+            "bant_gecirgen": 18,
+            "bant_gecirgen_notch": 2,
+            "medyan_taban_cizgisi": 11,
+            "medyan_wavelet_dongusel": 1,
+            "rls_bant_gecirgen": 80
+          },
+          "ornek_sayisi": 112,
+          "safsizlik": 0.45392219387755095
+        },
+        "sag": {
+          "tahmin": "bant_gecirgen_notch",
+          "dagilim": {
+            "bant_gecirgen": 30,
+            "bant_gecirgen_notch": 68,
+            "medyan_notch": 41,
+            "medyan_taban_cizgisi": 11,
+            "medyan_wavelet": 1,
+            "medyan_wavelet_dongusel": 1,
+            "nlms": 1,
+            "rls": 12,
+            "rls_bant_gecirgen": 68
+          },
+          "ornek_sayisi": 233,
+          "safsizlik": 0.7771740131518355
+        }
+      }
+    }
+  },
+  "kalibrasyon": {
+    "GG#ref1": {
+      "filtresiz": -8.36416748927039,
+      "bant_gecirgen": 6.50120502575107,
+      "bant_gecirgen_notch": 8.220066497854075,
+      "medyan_taban_cizgisi": 6.789274609442058,
+      "medyan_notch": 8.555313575107295,
+      "wavelet_yumusak": -9.627219635193129,
+      "wavelet_sert": -7.672736394849784,
+      "notch_wavelet": -1.3336521587982817,
+      "medyan_wavelet": 4.829766373390557,
+      "wavelet_dongusel": -9.196178364806865,
+      "medyan_wavelet_dongusel": 5.455850905579399,
+      "lms": 2.0168216309012883,
+      "nlms": 0.4247793004291838,
+      "rls": 5.154009789699568,
+      "rls_bant_gecirgen": 10.148076879828324
+    },
+    "*#ref1": {
+      "filtresiz": -7.5562797500000025,
+      "bant_gecirgen": 4.952960663888887,
+      "bant_gecirgen_notch": 6.083048274999999,
+      "medyan_taban_cizgisi": 5.2753512388888915,
+      "medyan_notch": 6.443064188888895,
+      "wavelet_yumusak": -11.302758588888885,
+      "wavelet_sert": -7.635620866666667,
+      "notch_wavelet": -4.932420127777779,
+      "medyan_wavelet": 2.5843862972222222,
+      "wavelet_dongusel": -10.97369915,
+      "medyan_wavelet_dongusel": 3.1782745000000023,
+      "lms": 0.25252598888888844,
+      "nlms": -2.1215427611111113,
+      "rls": 2.372785766666666,
+      "rls_bant_gecirgen": 8.018513975000001
+    },
+    "SS#ref0": {
+      "filtresiz": -9.24818775862069,
+      "bant_gecirgen": 8.172193965517241,
+      "bant_gecirgen_notch": 8.234253724137929,
+      "medyan_taban_cizgisi": 9.355560724137929,
+      "medyan_notch": 9.44971775862069,
+      "wavelet_yumusak": -11.217660241379312,
+      "wavelet_sert": -6.4817138275862085,
+      "notch_wavelet": -5.290365931034482,
+      "medyan_wavelet": 8.234479103448276,
+      "wavelet_dongusel": -10.948496931034482,
+      "medyan_wavelet_dongusel": 8.484995379310346
+    },
+    "*#ref0": {
+      "filtresiz": -6.49132595,
+      "bant_gecirgen": 7.068078591666666,
+      "bant_gecirgen_notch": 7.092430933333333,
+      "medyan_taban_cizgisi": 7.560192366666667,
+      "medyan_notch": 7.592028200000002,
+      "wavelet_yumusak": -11.042495666666667,
+      "wavelet_sert": -6.519189883333332,
+      "notch_wavelet": -7.442367766666669,
+      "medyan_wavelet": 5.667239616666668,
+      "wavelet_dongusel": -10.82727978333333,
+      "medyan_wavelet_dongusel": 6.110542266666668
+    },
+    "SG#ref0": {
+      "filtresiz": -5.612765593406593,
+      "bant_gecirgen": 6.716217648351648,
+      "bant_gecirgen_notch": 6.7285533406593405,
+      "medyan_taban_cizgisi": 6.98804201098901,
+      "medyan_notch": 7.000017241758242,
+      "wavelet_yumusak": -10.986673989010992,
+      "wavelet_sert": -6.531132802197802,
+      "notch_wavelet": -8.12817054945055,
+      "medyan_wavelet": 4.8491083516483515,
+      "wavelet_dongusel": -10.788650142857138,
+      "medyan_wavelet_dongusel": 5.353848417582417
+    },
+    "SS#ref1": {
+      "filtresiz": -7.5562797500000025,
+      "bant_gecirgen": 4.952960663888887,
+      "bant_gecirgen_notch": 6.083048274999999,
+      "medyan_taban_cizgisi": 5.2753512388888915,
+      "medyan_notch": 6.443064188888895,
+      "wavelet_yumusak": -11.302758588888885,
+      "wavelet_sert": -7.635620866666667,
+      "notch_wavelet": -4.932420127777779,
+      "medyan_wavelet": 2.5843862972222222,
+      "wavelet_dongusel": -10.97369915,
+      "medyan_wavelet_dongusel": 3.1782745000000023,
+      "lms": 0.25252598888888844,
+      "nlms": -2.1215427611111113,
+      "rls": 2.372785766666666,
+      "rls_bant_gecirgen": 8.018513975000001
+    },
+    "SG#ref1": {
+      "filtresiz": -4.444229583333334,
+      "bant_gecirgen": 3.8236054999999998,
+      "bant_gecirgen_notch": 3.915923333333334,
+      "medyan_taban_cizgisi": 3.9659796666666662,
+      "medyan_notch": 4.088364833333334,
+      "wavelet_yumusak": -10.599502333333334,
+      "wavelet_sert": -3.5565268333333333,
+      "notch_wavelet": -8.306666250000001,
+      "medyan_wavelet": 0.7642795000000002,
+      "wavelet_dongusel": -10.271355083333333,
+      "medyan_wavelet_dongusel": 1.4174806666666668,
+      "lms": -3.5721495,
+      "nlms": -7.511726499999999,
+      "rls": -3.3275946666666663,
+      "rls_bant_gecirgen": 4.74519575
+    },
+    "GS#ref1": {
+      "filtresiz": -6.232476321428572,
+      "bant_gecirgen": 1.9034963482142853,
+      "bant_gecirgen_notch": 1.946327723214287,
+      "medyan_taban_cizgisi": 2.3089432678571424,
+      "medyan_notch": 2.372432892857143,
+      "wavelet_yumusak": -15.028840991071428,
+      "wavelet_sert": -8.04720974107143,
+      "notch_wavelet": -12.069276160714285,
+      "medyan_wavelet": -1.9210194285714286,
+      "wavelet_dongusel": -14.92690686607142,
+      "medyan_wavelet_dongusel": -1.3899741875,
+      "lms": -2.8436247053571435,
+      "nlms": -6.592967142857142,
+      "rls": -2.575691214285713,
+      "rls_bant_gecirgen": 4.079332696428574
+    }
+  },
+  "ustveri": {
+    "kayit_sayisi": 480,
+    "ic_ice_capraz_dogrulama": {
+      "dogruluk": 0.48541666666666666,
+      "pratik_isabet": 0.7729166666666667,
+      "ortalama_pismanlik_db": 0.477845075,
+      "medyan_pismanlik_db": 0.0,
+      "kotu_secim_orani": 0.1375,
+      "kat_derinlikleri": [
+        3,
+        2,
+        2,
+        3,
+        2
+      ]
+    },
+    "capraz_dogrulama": {
+      "dogruluk": 0.48333333333333334,
+      "pratik_isabet": 0.7791666666666667,
+      "ortalama_pismanlik_db": 0.4558344770833333,
+      "medyan_pismanlik_db": 0.0,
+      "kotu_secim_orani": 0.125,
+      "not": "derinlik ayni katlarda secildi; secim yanliligi tasir"
+    },
+    "kural_tabanli": {
+      "dogruluk": 0.22291666666666668,
+      "ortalama_pismanlik_db": 0.9519885916666667,
+      "pratik_isabet": 0.6166666666666667
+    },
+    "secilen_derinlik": 2
+  }
+}

@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv/
+ciktilar/yeniden_egitim/egitim_verisi*.csv
+ciktilar/yeniden_egitim/ilk_aday/kazanc_modeli.json
+inceleme/veri/physionet/mitdb/
+inceleme/veri/physionet/nstdb/
+.playwright-mcp/
+# Bu bilgisayardaki ../ecg.csv dosyasını okuyan kişisel deneme betiği.
+/test_ecg.py
+.env
+.env.*
+!.env.example

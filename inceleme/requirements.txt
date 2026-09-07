@@ -1,0 +1,7 @@
+# Yalnızca inceleme betikleri; uygulamanın requirements.txt dosyasını değiştirmez.
+numpy>=2.0
+scipy>=1.10
+pandas>=2.0
+matplotlib>=3.7
+wfdb==4.3.1
+httpx>=0.27

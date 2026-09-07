@@ -34,294 +34,160 @@
       "yogun_bakim"
     ],
     "oznitelik_onemleri": {
-      "taban_cizgisi_orani": 0.0009156256874624613,
-      "sebeke_orani": 0.3175830569003285,
-      "sebeke_harmonik_orani": 0.03895176075545269,
-      "sebeke_frekansi": 0.1285906085107962,
-      "yuksek_frekans_orani": 0.13419591687156543,
+      "taban_cizgisi_orani": 0.0,
+      "sebeke_orani": 0.14513788098693758,
+      "sebeke_harmonik_orani": 0.04726052249637155,
+      "sebeke_frekansi": 0.1451378809869377,
+      "yuksek_frekans_orani": 0.14159959228027055,
       "qrs_bandi_orani": 0.0,
       "spektral_duzluk": 0.0,
-      "spektral_kenar_orani": 0.0797177018984369,
+      "spektral_kenar_orani": 0.08359324986683478,
       "impulsivite": 0.0,
       "duragansizlik": 0.0,
-      "taban_kayma_orani": 0.0,
+      "taban_kayma_orani": 0.003694418788758404,
       "tahmini_snr_db": 0.0,
-      "kalp_hizi_bpm": 0.005659425336549865,
+      "kalp_hizi_bpm": 0.1433006926200143,
       "qrs_belirginligi": 0.0,
       "sifir_gecis_orani": 0.0,
-      "referans_var": 0.14982965794840392,
+      "referans_var": 0.14513788098693756,
       "referans_korelasyon": 0.0,
-      "referans_sebeke_orani": 0.14455624609100398,
+      "referans_sebeke_orani": 0.14513788098693756,
       "ornekleme_frekansi": 0.0
     },
     "kok": {
       "tahmin": "ambulans_nakil",
       "dagilim": {
-        "ambulans_nakil": 60,
-        "ameliyathane_elektrokoter": 60,
-        "efor_testi": 60,
-        "ev_tipi_tek_kanal": 60,
-        "giyilebilir_kuru_elektrot": 60,
-        "holter_ayaktan": 60,
-        "klinik_dinlenme": 60,
-        "yogun_bakim": 60
+        "ambulans_nakil": 40,
+        "ameliyathane_elektrokoter": 40,
+        "efor_testi": 40,
+        "ev_tipi_tek_kanal": 40,
+        "giyilebilir_kuru_elektrot": 40,
+        "holter_ayaktan": 40,
+        "klinik_dinlenme": 40,
+        "yogun_bakim": 40
       },
-      "ornek_sayisi": 480,
+      "ornek_sayisi": 320,
       "safsizlik": 0.875,
-      "oznitelik_indeksi": 15,
-      "oznitelik_adi": "referans_var",
-      "esik": 0.5,
+      "oznitelik_indeksi": 3,
+      "oznitelik_adi": "sebeke_frekansi",
+      "esik": 55.0,
       "sol": {
-        "tahmin": "ev_tipi_tek_kanal",
+        "tahmin": "ambulans_nakil",
         "dagilim": {
-          "ev_tipi_tek_kanal": 60,
-          "holter_ayaktan": 60
+          "ambulans_nakil": 40,
+          "ameliyathane_elektrokoter": 40,
+          "efor_testi": 40,
+          "holter_ayaktan": 40,
+          "klinik_dinlenme": 40,
+          "yogun_bakim": 40
         },
-        "ornek_sayisi": 120,
-        "safsizlik": 0.5,
-        "oznitelik_indeksi": 1,
-        "oznitelik_adi": "sebeke_orani",
-        "esik": 0.1836857580645161,
+        "ornek_sayisi": 240,
+        "safsizlik": 0.8333333333333333,
+        "oznitelik_indeksi": 15,
+        "oznitelik_adi": "referans_var",
+        "esik": 0.5,
         "sol": {
           "tahmin": "holter_ayaktan",
           "dagilim": {
-            "holter_ayaktan": 60
+            "holter_ayaktan": 40
           },
-          "ornek_sayisi": 60,
+          "ornek_sayisi": 40,
           "safsizlik": 0.0
         },
         "sag": {
-          "tahmin": "ev_tipi_tek_kanal",
-          "dagilim": {
-            "ev_tipi_tek_kanal": 60
-          },
-          "ornek_sayisi": 60,
-          "safsizlik": 0.0
-        }
-      },
-      "sag": {
-        "tahmin": "ambulans_nakil",
-        "dagilim": {
-          "ambulans_nakil": 60,
-          "ameliyathane_elektrokoter": 60,
-          "efor_testi": 60,
-          "giyilebilir_kuru_elektrot": 60,
-          "klinik_dinlenme": 60,
-          "yogun_bakim": 60
-        },
-        "ornek_sayisi": 360,
-        "safsizlik": 0.8333333333333333,
-        "oznitelik_indeksi": 17,
-        "oznitelik_adi": "referans_sebeke_orani",
-        "esik": 0.0760787419354839,
-        "sol": {
           "tahmin": "ambulans_nakil",
           "dagilim": {
-            "ambulans_nakil": 60,
-            "efor_testi": 3,
-            "giyilebilir_kuru_elektrot": 60
+            "ambulans_nakil": 40,
+            "ameliyathane_elektrokoter": 40,
+            "efor_testi": 40,
+            "klinik_dinlenme": 40,
+            "yogun_bakim": 40
           },
-          "ornek_sayisi": 123,
-          "safsizlik": 0.5234979179060084,
-          "oznitelik_indeksi": 3,
-          "oznitelik_adi": "sebeke_frekansi",
-          "esik": 55.0,
+          "ornek_sayisi": 200,
+          "safsizlik": 0.7999999999999999,
+          "oznitelik_indeksi": 17,
+          "oznitelik_adi": "referans_sebeke_orani",
+          "esik": 0.038457876800801344,
           "sol": {
             "tahmin": "ambulans_nakil",
             "dagilim": {
-              "ambulans_nakil": 60,
-              "efor_testi": 3,
-              "giyilebilir_kuru_elektrot": 4
+              "ambulans_nakil": 40
             },
-            "ornek_sayisi": 67,
-            "safsizlik": 0.19247048340387607,
-            "oznitelik_indeksi": 1,
-            "oznitelik_adi": "sebeke_orani",
-            "esik": 0.036305274193548384,
-            "sol": {
-              "tahmin": "giyilebilir_kuru_elektrot",
-              "dagilim": {
-                "efor_testi": 2,
-                "giyilebilir_kuru_elektrot": 4
-              },
-              "ornek_sayisi": 6,
-              "safsizlik": 0.4444444444444444
-            },
-            "sag": {
-              "tahmin": "ambulans_nakil",
-              "dagilim": {
-                "ambulans_nakil": 60,
-                "efor_testi": 1
-              },
-              "ornek_sayisi": 61,
-              "safsizlik": 0.03224939532383764,
-              "oznitelik_indeksi": 1,
-              "oznitelik_adi": "sebeke_orani",
-              "esik": 0.06729604838709678,
-              "sol": {
-                "tahmin": "ambulans_nakil",
-                "dagilim": {
-                  "ambulans_nakil": 4,
-                  "efor_testi": 1
-                },
-                "ornek_sayisi": 5,
-                "safsizlik": 0.31999999999999984
-              },
-              "sag": {
-                "tahmin": "ambulans_nakil",
-                "dagilim": {
-                  "ambulans_nakil": 56
-                },
-                "ornek_sayisi": 56,
-                "safsizlik": 0.0
-              }
-            }
-          },
-          "sag": {
-            "tahmin": "giyilebilir_kuru_elektrot",
-            "dagilim": {
-              "giyilebilir_kuru_elektrot": 56
-            },
-            "ornek_sayisi": 56,
-            "safsizlik": 0.0
-          }
-        },
-        "sag": {
-          "tahmin": "ameliyathane_elektrokoter",
-          "dagilim": {
-            "ameliyathane_elektrokoter": 60,
-            "efor_testi": 57,
-            "klinik_dinlenme": 60,
-            "yogun_bakim": 60
-          },
-          "ornek_sayisi": 237,
-          "safsizlik": 0.7498798269508091,
-          "oznitelik_indeksi": 1,
-          "oznitelik_adi": "sebeke_orani",
-          "esik": 0.2482805322580645,
-          "sol": {
-            "tahmin": "efor_testi",
-            "dagilim": {
-              "efor_testi": 57
-            },
-            "ornek_sayisi": 57,
+            "ornek_sayisi": 40,
             "safsizlik": 0.0
           },
           "sag": {
             "tahmin": "ameliyathane_elektrokoter",
             "dagilim": {
-              "ameliyathane_elektrokoter": 60,
-              "klinik_dinlenme": 60,
-              "yogun_bakim": 60
+              "ameliyathane_elektrokoter": 40,
+              "efor_testi": 40,
+              "klinik_dinlenme": 40,
+              "yogun_bakim": 40
             },
-            "ornek_sayisi": 180,
-            "safsizlik": 0.6666666666666667,
+            "ornek_sayisi": 160,
+            "safsizlik": 0.75,
             "oznitelik_indeksi": 4,
             "oznitelik_adi": "yuksek_frekans_orani",
-            "esik": 0.017172209677419354,
+            "esik": 0.021543597542827173,
             "sol": {
               "tahmin": "klinik_dinlenme",
               "dagilim": {
-                "ameliyathane_elektrokoter": 3,
-                "klinik_dinlenme": 59,
-                "yogun_bakim": 58
+                "ameliyathane_elektrokoter": 1,
+                "klinik_dinlenme": 40,
+                "yogun_bakim": 40
               },
-              "ornek_sayisi": 120,
-              "safsizlik": 0.5240277777777778,
+              "ornek_sayisi": 81,
+              "safsizlik": 0.5121170553269319,
               "oznitelik_indeksi": 7,
               "oznitelik_adi": "spektral_kenar_orani",
-              "esik": 0.606,
+              "esik": 0.797,
               "sol": {
                 "tahmin": "klinik_dinlenme",
                 "dagilim": {
-                  "ameliyathane_elektrokoter": 2,
-                  "klinik_dinlenme": 58,
-                  "yogun_bakim": 15
+                  "klinik_dinlenme": 39,
+                  "yogun_bakim": 9
                 },
-                "ornek_sayisi": 75,
-                "safsizlik": 0.3612444444444445,
+                "ornek_sayisi": 48,
+                "safsizlik": 0.3046875,
                 "oznitelik_indeksi": 2,
                 "oznitelik_adi": "sebeke_harmonik_orani",
-                "esik": 0.08415556451612903,
+                "esik": 0.10206271509898884,
                 "sol": {
                   "tahmin": "klinik_dinlenme",
                   "dagilim": {
-                    "klinik_dinlenme": 56,
-                    "yogun_bakim": 3
+                    "klinik_dinlenme": 39,
+                    "yogun_bakim": 1
                   },
-                  "ornek_sayisi": 59,
-                  "safsizlik": 0.09652398735995393,
-                  "oznitelik_indeksi": 12,
-                  "oznitelik_adi": "kalp_hizi_bpm",
-                  "esik": 81.56237435483871,
+                  "ornek_sayisi": 40,
+                  "safsizlik": 0.04875000000000007,
+                  "oznitelik_indeksi": 2,
+                  "oznitelik_adi": "sebeke_harmonik_orani",
+                  "esik": 0.0868133820697752,
                   "sol": {
                     "tahmin": "klinik_dinlenme",
                     "dagilim": {
-                      "klinik_dinlenme": 52
+                      "klinik_dinlenme": 35
                     },
-                    "ornek_sayisi": 52,
+                    "ornek_sayisi": 35,
                     "safsizlik": 0.0
                   },
                   "sag": {
                     "tahmin": "klinik_dinlenme",
                     "dagilim": {
                       "klinik_dinlenme": 4,
-                      "yogun_bakim": 3
+                      "yogun_bakim": 1
                     },
-                    "ornek_sayisi": 7,
-                    "safsizlik": 0.48979591836734704
+                    "ornek_sayisi": 5,
+                    "safsizlik": 0.31999999999999984
                   }
                 },
                 "sag": {
                   "tahmin": "yogun_bakim",
                   "dagilim": {
-                    "ameliyathane_elektrokoter": 2,
-                    "klinik_dinlenme": 2,
-                    "yogun_bakim": 12
+                    "yogun_bakim": 8
                   },
-                  "ornek_sayisi": 16,
-                  "safsizlik": 0.40625,
-                  "oznitelik_indeksi": 1,
-                  "oznitelik_adi": "sebeke_orani",
-                  "esik": 0.48077800000000004,
-                  "sol": {
-                    "tahmin": "yogun_bakim",
-                    "dagilim": {
-                      "klinik_dinlenme": 2,
-                      "yogun_bakim": 3
-                    },
-                    "ornek_sayisi": 5,
-                    "safsizlik": 0.48
-                  },
-                  "sag": {
-                    "tahmin": "yogun_bakim",
-                    "dagilim": {
-                      "ameliyathane_elektrokoter": 2,
-                      "yogun_bakim": 9
-                    },
-                    "ornek_sayisi": 11,
-                    "safsizlik": 0.2975206611570247,
-                    "oznitelik_indeksi": 4,
-                    "oznitelik_adi": "yuksek_frekans_orani",
-                    "esik": 0.0093005,
-                    "sol": {
-                      "tahmin": "yogun_bakim",
-                      "dagilim": {
-                        "yogun_bakim": 6
-                      },
-                      "ornek_sayisi": 6,
-                      "safsizlik": 0.0
-                    },
-                    "sag": {
-                      "tahmin": "yogun_bakim",
-                      "dagilim": {
-                        "ameliyathane_elektrokoter": 2,
-                        "yogun_bakim": 3
-                      },
-                      "ornek_sayisi": 5,
-                      "safsizlik": 0.48
-                    }
-                  }
+                  "ornek_sayisi": 8,
+                  "safsizlik": 0.0
                 }
               },
               "sag": {
@@ -329,92 +195,98 @@
                 "dagilim": {
                   "ameliyathane_elektrokoter": 1,
                   "klinik_dinlenme": 1,
-                  "yogun_bakim": 43
+                  "yogun_bakim": 31
                 },
-                "ornek_sayisi": 45,
-                "safsizlik": 0.08592592592592585,
-                "oznitelik_indeksi": 0,
-                "oznitelik_adi": "taban_cizgisi_orani",
-                "esik": 0.024663064516129034,
+                "ornek_sayisi": 33,
+                "safsizlik": 0.11570247933884292,
+                "oznitelik_indeksi": 10,
+                "oznitelik_adi": "taban_kayma_orani",
+                "esik": 0.6696648097334285,
                 "sol": {
                   "tahmin": "yogun_bakim",
                   "dagilim": {
                     "ameliyathane_elektrokoter": 1,
                     "klinik_dinlenme": 1,
-                    "yogun_bakim": 10
+                    "yogun_bakim": 3
                   },
-                  "ornek_sayisi": 12,
-                  "safsizlik": 0.29166666666666663,
-                  "oznitelik_indeksi": 2,
-                  "oznitelik_adi": "sebeke_harmonik_orani",
-                  "esik": 0.0833405,
-                  "sol": {
-                    "tahmin": "yogun_bakim",
-                    "dagilim": {
-                      "yogun_bakim": 7
-                    },
-                    "ornek_sayisi": 7,
-                    "safsizlik": 0.0
-                  },
-                  "sag": {
-                    "tahmin": "yogun_bakim",
-                    "dagilim": {
-                      "ameliyathane_elektrokoter": 1,
-                      "klinik_dinlenme": 1,
-                      "yogun_bakim": 3
-                    },
-                    "ornek_sayisi": 5,
-                    "safsizlik": 0.56
-                  }
+                  "ornek_sayisi": 5,
+                  "safsizlik": 0.56
                 },
                 "sag": {
                   "tahmin": "yogun_bakim",
                   "dagilim": {
-                    "yogun_bakim": 33
+                    "yogun_bakim": 28
                   },
-                  "ornek_sayisi": 33,
+                  "ornek_sayisi": 28,
                   "safsizlik": 0.0
                 }
               }
             },
             "sag": {
-              "tahmin": "ameliyathane_elektrokoter",
+              "tahmin": "efor_testi",
               "dagilim": {
-                "ameliyathane_elektrokoter": 57,
-                "klinik_dinlenme": 1,
-                "yogun_bakim": 2
+                "ameliyathane_elektrokoter": 39,
+                "efor_testi": 40
               },
-              "ornek_sayisi": 60,
-              "safsizlik": 0.09611111111111115,
-              "oznitelik_indeksi": 4,
-              "oznitelik_adi": "yuksek_frekans_orani",
-              "esik": 0.023056467741935482,
+              "ornek_sayisi": 79,
+              "safsizlik": 0.4999198846338727,
+              "oznitelik_indeksi": 12,
+              "oznitelik_adi": "kalp_hizi_bpm",
+              "esik": 108.57779244090102,
               "sol": {
                 "tahmin": "ameliyathane_elektrokoter",
                 "dagilim": {
-                  "ameliyathane_elektrokoter": 5,
-                  "klinik_dinlenme": 1,
-                  "yogun_bakim": 2
+                  "ameliyathane_elektrokoter": 39
                 },
-                "ornek_sayisi": 8,
-                "safsizlik": 0.53125
+                "ornek_sayisi": 39,
+                "safsizlik": 0.0
               },
               "sag": {
-                "tahmin": "ameliyathane_elektrokoter",
+                "tahmin": "efor_testi",
                 "dagilim": {
-                  "ameliyathane_elektrokoter": 52
+                  "efor_testi": 40
                 },
-                "ornek_sayisi": 52,
+                "ornek_sayisi": 40,
                 "safsizlik": 0.0
               }
             }
           }
+        }
+      },
+      "sag": {
+        "tahmin": "ev_tipi_tek_kanal",
+        "dagilim": {
+          "ev_tipi_tek_kanal": 40,
+          "giyilebilir_kuru_elektrot": 40
+        },
+        "ornek_sayisi": 80,
+        "safsizlik": 0.5,
+        "oznitelik_indeksi": 1,
+        "oznitelik_adi": "sebeke_orani",
+        "esik": 0.21148858469993537,
+        "sol": {
+          "tahmin": "giyilebilir_kuru_elektrot",
+          "dagilim": {
+            "giyilebilir_kuru_elektrot": 40
+          },
+          "ornek_sayisi": 40,
+          "safsizlik": 0.0
+        },
+        "sag": {
+          "tahmin": "ev_tipi_tek_kanal",
+          "dagilim": {
+            "ev_tipi_tek_kanal": 40
+          },
+          "ornek_sayisi": 40,
+          "safsizlik": 0.0
         }
       }
     }
   },
   "kalibrasyon": {},
   "ustveri": {
-    "capraz_dogrulama_dogrulugu": 0.9270833333333334
+    "surum": "2026-09-07-v3",
+    "oznitelik_surumu": 2,
+    "kayit_sayisi": 320
   }
 }

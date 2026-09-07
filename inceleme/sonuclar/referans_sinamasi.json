@@ -1,0 +1,5 @@
+{
+  "case": "EKG copied into reference channel",
+  "method": "rls_bant_gecirgen",
+  "output_to_input_rms_ratio": 0.0024474088439240035
+}

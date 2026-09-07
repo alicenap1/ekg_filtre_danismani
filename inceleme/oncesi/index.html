@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EKG Filtre Danışmanı</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Chart.js for Signal Plotting -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+        body { font-family: 'Inter', sans-serif; background-color: #f3f4f6; }
+    </style>
+</head>
+<body class="text-gray-800 antialiased min-h-screen flex flex-col">
+
+    <!-- Header -->
+    <header class="bg-indigo-600 text-white shadow-lg py-6">
+        <div class="max-w-5xl mx-auto px-4 flex items-center justify-between">
+            <div>
+                <h1 class="text-3xl font-bold">EKG Filtre Danışmanı</h1>
+                <p class="mt-1 text-indigo-100">Akıllı Gürültü Analizi ve Algoritma Önerisi</p>
+            </div>
+            <div class="hidden sm:block text-right text-indigo-100 text-sm">
+                <span class="block">Ortam Tanıma: <strong>%92.7</strong></span>
+                <span class="block">Pişmanlık (Regret): <strong>0.247 dB</strong></span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-grow max-w-5xl mx-auto w-full px-4 py-8 grid grid-cols-1 md:grid-cols-3 gap-8">
+        
+        <!-- Left Column: Input Form -->
+        <div class="md:col-span-1 space-y-6">
+            <div class="bg-white rounded-xl shadow p-6">
+                <h2 class="text-lg font-semibold border-b pb-2 mb-4">Sinyal Yükle</h2>
+                
+                <form id="uploadForm" class="space-y-4">
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-1">EKG Dosyası (.csv)</label>
+                        <input type="file" id="fileInput" accept=".csv,.txt" required
+                               class="w-full text-sm text-gray-500 file:mr-4 file:py-2 file:px-4 file:rounded-md file:border-0 file:text-sm file:font-semibold file:bg-indigo-50 file:text-indigo-700 hover:file:bg-indigo-100">
+                    </div>
+                    
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-1">Örnekleme Frekansı (Hz)</label>
+                        <input type="number" id="fsInput" value="250" class="w-full border-gray-300 rounded-md shadow-sm p-2 border focus:ring-indigo-500 focus:border-indigo-500" required>
+                    </div>
+
+                    <div class="flex items-center">
+                        <input type="checkbox" id="refInput" class="h-4 w-4 text-indigo-600 border-gray-300 rounded focus:ring-indigo-500">
+                        <label for="refInput" class="ml-2 block text-sm text-gray-900">
+                            2. Sütun Referans Sinyali
+                        </label>
+                    </div>
+
+                    <button type="submit" id="submitBtn" class="w-full bg-indigo-600 text-white font-semibold py-2 px-4 rounded-md hover:bg-indigo-700 transition duration-200">
+                        Analiz Et
+                    </button>
+                </form>
+                
+                <div id="loading" class="hidden mt-4 text-center text-sm text-indigo-600 font-medium animate-pulse">
+                    Model çalışıyor, lütfen bekleyin...
+                </div>
+                <div id="error" class="hidden mt-4 text-center text-sm text-red-600 font-medium"></div>
+            </div>
+        </div>
+
+        <!-- Right Column: Results & Charts -->
+        <div class="md:col-span-2 space-y-6">
+            
+            <!-- Result Cards (Hidden initially) -->
+            <div id="resultsPanel" class="hidden grid-cols-1 sm:grid-cols-2 gap-4">
+                <div class="bg-white rounded-xl shadow p-5 border-l-4 border-blue-500">
+                    <p class="text-sm text-gray-500 font-medium uppercase tracking-wider">Tahmini Ortam</p>
+                    <h3 id="resEnvironment" class="text-2xl font-bold text-gray-900 mt-1">-</h3>
+                    <p id="resConf" class="text-sm text-gray-500 mt-1">Güven: -</p>
+                </div>
+                
+                <div class="bg-white rounded-xl shadow p-5 border-l-4 border-green-500">
+                    <p class="text-sm text-gray-500 font-medium uppercase tracking-wider">Önerilen Filtre</p>
+                    <h3 id="resFilter" class="text-2xl font-bold text-gray-900 mt-1">-</h3>
+                    <p id="resDesc" class="text-sm text-gray-500 mt-1">-</p>
+                </div>
+            </div>
+
+            <!-- Chart -->
+            <div id="chartContainer" class="bg-white rounded-xl shadow p-6 hidden">
+                <h2 class="text-lg font-semibold mb-4 text-gray-800">Sinyal Önizleme (İlk 1000 Örneklem)</h2>
+                <canvas id="signalChart" width="400" height="150"></canvas>
+            </div>
+
+            <!-- Gerekçe & Alternatifler -->
+            <div id="detailsPanel" class="bg-white rounded-xl shadow p-6 hidden">
+                <h2 class="text-lg font-semibold border-b pb-2 mb-4 text-gray-800">Karar Gerekçesi</h2>
+                <ul id="rationaleList" class="list-disc pl-5 space-y-2 text-gray-700 text-sm mb-6"></ul>
+
+                <h2 class="text-lg font-semibold border-b pb-2 mb-4 text-gray-800">Uygulanabilir Alternatifler</h2>
+                <div class="overflow-x-auto">
+                    <table class="min-w-full divide-y divide-gray-200">
+                        <thead>
+                            <tr>
+                                <th class="px-3 py-2 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Filtre Adı</th>
+                                <th class="px-3 py-2 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Beklenen Kalite</th>
+                            </tr>
+                        </thead>
+                        <tbody id="alternativesTable" class="bg-white divide-y divide-gray-200 text-sm text-gray-700"></tbody>
+                    </table>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <script>
+        let chartInstance = null;
+
+        document.getElementById('uploadForm').addEventListener('submit', async (e) => {
+            e.preventDefault();
+            
+            const fileInput = document.getElementById('fileInput');
+            const fsInput = document.getElementById('fsInput').value;
+            const refInput = document.getElementById('refInput').checked;
+            
+            if (fileInput.files.length === 0) return;
+
+            // UI durumlari
+            document.getElementById('submitBtn').disabled = true;
+            document.getElementById('loading').classList.remove('hidden');
+            document.getElementById('error').classList.add('hidden');
+            document.getElementById('resultsPanel').classList.add('hidden');
+            document.getElementById('chartContainer').classList.add('hidden');
+            document.getElementById('detailsPanel').classList.add('hidden');
+            document.getElementById('resultsPanel').classList.remove('grid');
+
+            const formData = new FormData();
+            formData.append("file", fileInput.files[0]);
+            formData.append("fs", fsInput);
+            formData.append("referans_var", refInput);
+
+            try {
+                // API Cagrisi
+                const response = await fetch('http://127.0.0.1:8000/api/tavsiye', {
+                    method: 'POST',
+                    body: formData
+                });
+                
+                if (!response.ok) {
+                    const err = await response.json();
+                    throw new Error(err.detail || "Bir hata oluştu");
+                }
+
+                const data = await response.json();
+                showResults(data);
+                
+            } catch (err) {
+                const errorDiv = document.getElementById('error');
+                errorDiv.textContent = err.message;
+                errorDiv.classList.remove('hidden');
+            } finally {
+                document.getElementById('submitBtn').disabled = false;
+                document.getElementById('loading').classList.add('hidden');
+            }
+        });
+
+        function showResults(data) {
+            const tavsiye = data.tavsiye;
+
+            // Kartlar
+            document.getElementById('resEnvironment').textContent = tavsiye.ortam_tahmini || "Bilinmiyor";
+            document.getElementById('resConf').textContent = `Güven: %${(tavsiye.ortam_guveni * 100).toFixed(1)}`;
+            document.getElementById('resFilter').textContent = tavsiye.yontem_adi;
+            document.getElementById('resDesc').textContent = tavsiye.yontem_aciklamasi;
+            
+            document.getElementById('resultsPanel').classList.remove('hidden');
+            document.getElementById('resultsPanel').classList.add('grid');
+
+            // Gerekce Listesi
+            const rList = document.getElementById('rationaleList');
+            rList.innerHTML = '';
+            tavsiye.gerekce.forEach(g => {
+                const li = document.createElement('li');
+                li.textContent = g;
+                rList.appendChild(li);
+            });
+
+            // Alternatifler Tablosu
+            const aTable = document.getElementById('alternativesTable');
+            aTable.innerHTML = '';
+            tavsiye.alternatifler.forEach(alt => {
+                const tr = document.createElement('tr');
+                tr.innerHTML = `<td class="px-3 py-2 font-medium">${alt.ad}</td><td class="px-3 py-2">${alt.skor.toFixed(2)} dB</td>`;
+                aTable.appendChild(tr);
+            });
+
+            document.getElementById('detailsPanel').classList.remove('hidden');
+
+            // Grafik Cizdirme
+            document.getElementById('chartContainer').classList.remove('hidden');
+            const ctx = document.getElementById('signalChart').getContext('2d');
+            
+            if(chartInstance) chartInstance.destroy();
+
+            chartInstance = new Chart(ctx, {
+                type: 'line',
+                data: {
+                    labels: Array.from({length: data.grafik_verisi.length}, (_, i) => i),
+                    datasets: [{
+                        label: 'Ham EKG',
+                        data: data.grafik_verisi,
+                        borderColor: 'rgb(79, 70, 229)',
+                        borderWidth: 1,
+                        pointRadius: 0,
+                        tension: 0.1
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    plugins: { legend: { display: false } },
+                    scales: {
+                        x: { display: false },
+                        y: { title: { display: true, text: 'Genlik' } }
+                    }
+                }
+            });
+        }
+    </script>
+</body>
+</html>

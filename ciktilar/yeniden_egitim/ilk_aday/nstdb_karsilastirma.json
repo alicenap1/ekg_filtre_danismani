@@ -1,0 +1,1743 @@
+{
+  "summary": {
+    "n": 288,
+    "regret": 2.5837668686606268,
+    "hit": 0.2743055555555556,
+    "harm": 0.10069444444444445,
+    "counts": {
+      "filtresiz": 113,
+      "bant_gecirgen": 175
+    },
+    "note": "\u00d6nceki incelemede kullan\u0131lan geli\u015ftirme stres testi; yeni kilitli test de\u011fil."
+  },
+  "windows": [
+    {
+      "record": "118e24",
+      "method": "filtresiz",
+      "regret": 0.31359523003803247,
+      "gain": 0.0
+    },
+    {
+      "record": "118e24",
+      "method": "filtresiz",
+      "regret": 4.5146644938417015,
+      "gain": 0.0
+    },
+    {
+      "record": "118e24",
+      "method": "bant_gecirgen",
+      "regret": 2.8876642034276205,
+      "gain": -2.8876642034276205
+    },
+    {
+      "record": "118e24",
+      "method": "bant_gecirgen",
+      "regret": 3.1903136665581915,
+      "gain": -3.1903136665581915
+    },
+    {
+      "record": "118e24",
+      "method": "filtresiz",
+      "regret": 0.0,
+      "gain": 0.0
+    },
+    {
+      "record": "118e24",
+      "method": "filtresiz",
+      "regret": 1.419264809968361,
+      "gain": 0.0
+    },
+    {
+      "record": "118e24",
+      "method": "filtresiz",
+      "regret": 1.278516539855815,
+      "gain": 0.0
+    },
+    {
+      "record": "118e24",
+      "method": "filtresiz",
+      "regret": 0.022101537051430142,
+      "gain": 0.0
+    },
+    {
+      "record": "118e24",
+      "method": "filtresiz",
+      "regret": 1.8266394589228563,
+      "gain": 0.0
+    },
+    {
+      "record": "118e24",
+      "method": "filtresiz",
+      "regret": 1.834824346290688,
+      "gain": 0.0
+    },
+    {
+      "record": "118e24",
+      "method": "filtresiz",
+      "regret": 1.8896375034568544,
+      "gain": 0.0
+    },
+    {
+      "record": "118e24",
+      "method": "filtresiz",
+      "regret": 0.48931932417175794,
+      "gain": 0.0
+    },
+    {
+      "record": "118e24",
+      "method": "filtresiz",
+      "regret": 4.604710572991802,
+      "gain": 0.0
+    },
+    {
+      "record": "118e24",
+      "method": "filtresiz",
+      "regret": 0.0,
+      "gain": 0.0
+    },
+    {
+      "record": "118e24",
+      "method": "filtresiz",
+      "regret": 0.923860867961011,
+      "gain": 0.0
+    },
+    {
+      "record": "118e24",
+      "method": "bant_gecirgen",
+      "regret": 0.0,
+      "gain": 4.400168749129441
+    },
+    {
+      "record": "118e24",
+      "method": "filtresiz",
+      "regret": 0.07085198009548321,
+      "gain": 0.0
+    },
+    {
+      "record": "118e24",
+      "method": "filtresiz",
+      "regret": 0.0472763770327731,
+      "gain": 0.0
+    },
+    {
+      "record": "118e24",
+      "method": "filtresiz",
+      "regret": 1.3873581314030066,
+      "gain": 0.0
+    },
+    {
+      "record": "118e24",
+      "method": "filtresiz",
+      "regret": 1.2302789907679372,
+      "gain": 0.0
+    },
+    {
+      "record": "118e24",
+      "method": "filtresiz",
+      "regret": 0.23515305649192086,
+      "gain": 0.0
+    },
+    {
+      "record": "118e24",
+      "method": "filtresiz",
+      "regret": 2.1884850733256336,
+      "gain": 0.0
+    },
+    {
+      "record": "118e24",
+      "method": "filtresiz",
+      "regret": 0.46576421239553856,
+      "gain": 0.0
+    },
+    {
+      "record": "118e24",
+      "method": "filtresiz",
+      "regret": 3.72646676631431,
+      "gain": 0.0
+    },
+    {
+      "record": "118e18",
+      "method": "filtresiz",
+      "regret": 2.9236303577713194,
+      "gain": 0.0
+    },
+    {
+      "record": "118e18",
+      "method": "bant_gecirgen",
+      "regret": 1.3429033001915252,
+      "gain": 5.838233354801001
+    },
+    {
+      "record": "118e18",
+      "method": "bant_gecirgen",
+      "regret": 0.7984867981915151,
+      "gain": 0.38373524766512546
+    },
+    {
+      "record": "118e18",
+      "method": "bant_gecirgen",
+      "regret": 0.6942443383576187,
+      "gain": 0.8838406771534135
+    },
+    {
+      "record": "118e18",
+      "method": "filtresiz",
+      "regret": 0.0,
+      "gain": 0.0
+    },
+    {
+      "record": "118e18",
+      "method": "filtresiz",
+      "regret": 2.701237058522978,
+      "gain": 0.0
+    },
+    {
+      "record": "118e18",
+      "method": "filtresiz",
+      "regret": 2.93670912351402,
+      "gain": 0.0
+    },
+    {
+      "record": "118e18",
+      "method": "filtresiz",
+      "regret": 1.5933667370412072,
+      "gain": 0.0
+    },
+    {
+      "record": "118e18",
+      "method": "filtresiz",
+      "regret": 3.478173889697579,
+      "gain": 0.0
+    },
+    {
+      "record": "118e18",
+      "method": "filtresiz",
+      "regret": 2.424551667255167,
+      "gain": 0.0
+    },
+    {
+      "record": "118e18",
+      "method": "filtresiz",
+      "regret": 3.244534525858901,
+      "gain": 0.0
+    },
+    {
+      "record": "118e18",
+      "method": "filtresiz",
+      "regret": 3.6381407090504734,
+      "gain": 0.0
+    },
+    {
+      "record": "118e18",
+      "method": "filtresiz",
+      "regret": 7.8581301249237185,
+      "gain": 0.0
+    },
+    {
+      "record": "118e18",
+      "method": "filtresiz",
+      "regret": 0.0,
+      "gain": 0.0
+    },
+    {
+      "record": "118e18",
+      "method": "filtresiz",
+      "regret": 3.7200208121121268,
+      "gain": 0.0
+    },
+    {
+      "record": "118e18",
+      "method": "bant_gecirgen",
+      "regret": 0.24966958111973891,
+      "gain": 7.0002896710888445
+    },
+    {
+      "record": "118e18",
+      "method": "bant_gecirgen",
+      "regret": 0.0,
+      "gain": 0.7151372628068025
+    },
+    {
+      "record": "118e18",
+      "method": "filtresiz",
+      "regret": 0.669687864780288,
+      "gain": 0.0
+    },
+    {
+      "record": "118e18",
+      "method": "filtresiz",
+      "regret": 3.6455188297184637,
+      "gain": 0.0
+    },
+    {
+      "record": "118e18",
+      "method": "filtresiz",
+      "regret": 3.132867353451405,
+      "gain": 0.0
+    },
+    {
+      "record": "118e18",
+      "method": "filtresiz",
+      "regret": 1.7266347557062085,
+      "gain": 0.0
+    },
+    {
+      "record": "118e18",
+      "method": "filtresiz",
+      "regret": 4.017386732165507,
+      "gain": 0.0
+    },
+    {
+      "record": "118e18",
+      "method": "filtresiz",
+      "regret": 1.9682084872151844,
+      "gain": 0.0
+    },
+    {
+      "record": "118e18",
+      "method": "filtresiz",
+      "regret": 5.493828530819127,
+      "gain": 0.0
+    },
+    {
+      "record": "118e12",
+      "method": "bant_gecirgen",
+      "regret": 0.005336081539896842,
+      "gain": 4.790211693190646
+    },
+    {
+      "record": "118e12",
+      "method": "bant_gecirgen",
+      "regret": 2.826226788083102,
+      "gain": 7.214773147785236
+    },
+    {
+      "record": "118e12",
+      "method": "bant_gecirgen",
+      "regret": 1.35873608202802,
+      "gain": 1.613454005248403
+    },
+    {
+      "record": "118e12",
+      "method": "bant_gecirgen",
+      "regret": 0.41913698120978715,
+      "gain": 3.4366313450674353
+    },
+    {
+      "record": "118e12",
+      "method": "filtresiz",
+      "regret": 0.03131203523846082,
+      "gain": 0.0
+    },
+    {
+      "record": "118e12",
+      "method": "filtresiz",
+      "regret": 3.927331649445259,
+      "gain": 0.0
+    },
+    {
+      "record": "118e12",
+      "method": "bant_gecirgen",
+      "regret": 3.1121371658374386,
+      "gain": 1.06045921564532
+    },
+    {
+      "record": "118e12",
+      "method": "filtresiz",
+      "regret": 4.932983638412132,
+      "gain": 0.0
+    },
+    {
+      "record": "118e12",
+      "method": "bant_gecirgen",
+      "regret": 2.646754232758643,
+      "gain": 1.951434533162522
+    },
+    {
+      "record": "118e12",
+      "method": "bant_gecirgen",
+      "regret": 3.163662137828,
+      "gain": 0.13027496479336165
+    },
+    {
+      "record": "118e12",
+      "method": "filtresiz",
+      "regret": 5.151286159549867,
+      "gain": 0.0
+    },
+    {
+      "record": "118e12",
+      "method": "bant_gecirgen",
+      "regret": 1.6512362429776344,
+      "gain": 3.8668013889979633
+    },
+    {
+      "record": "118e12",
+      "method": "bant_gecirgen",
+      "regret": 0.917468969251809,
+      "gain": 9.975454327667748
+    },
+    {
+      "record": "118e12",
+      "method": "filtresiz",
+      "regret": 0.7459923322205795,
+      "gain": 0.0
+    },
+    {
+      "record": "118e12",
+      "method": "filtresiz",
+      "regret": 6.0764576690156815,
+      "gain": 0.0
+    },
+    {
+      "record": "118e12",
+      "method": "bant_gecirgen",
+      "regret": 0.0,
+      "gain": 10.625752749785132
+    },
+    {
+      "record": "118e12",
+      "method": "bant_gecirgen",
+      "regret": 0.0,
+      "gain": 1.3427399605013042
+    },
+    {
+      "record": "118e12",
+      "method": "filtresiz",
+      "regret": 1.6562195584533335,
+      "gain": 0.0
+    },
+    {
+      "record": "118e12",
+      "method": "filtresiz",
+      "regret": 6.771980449428468,
+      "gain": 0.0
+    },
+    {
+      "record": "118e12",
+      "method": "bant_gecirgen",
+      "regret": 4.24391105496979,
+      "gain": 1.0857054178360013
+    },
+    {
+      "record": "118e12",
+      "method": "filtresiz",
+      "regret": 3.3918350941703452,
+      "gain": 0.0
+    },
+    {
+      "record": "118e12",
+      "method": "bant_gecirgen",
+      "regret": 1.7389406769609455,
+      "gain": 4.449986174536367
+    },
+    {
+      "record": "118e12",
+      "method": "bant_gecirgen",
+      "regret": 0.0,
+      "gain": 2.906449480549232
+    },
+    {
+      "record": "118e12",
+      "method": "bant_gecirgen",
+      "regret": 0.6999730406029263,
+      "gain": 6.817883156741539
+    },
+    {
+      "record": "118e06",
+      "method": "bant_gecirgen",
+      "regret": 0.946987366940828,
+      "gain": 6.57476333092389
+    },
+    {
+      "record": "118e06",
+      "method": "bant_gecirgen",
+      "regret": 2.563160287630671,
+      "gain": 8.451757865152437
+    },
+    {
+      "record": "118e06",
+      "method": "bant_gecirgen",
+      "regret": 1.6830628812072215,
+      "gain": 3.277431782166648
+    },
+    {
+      "record": "118e06",
+      "method": "bant_gecirgen",
+      "regret": 0.0,
+      "gain": 6.297753643869537
+    },
+    {
+      "record": "118e06",
+      "method": "bant_gecirgen",
+      "regret": 0.008378002369813231,
+      "gain": 0.766956792285157
+    },
+    {
+      "record": "118e06",
+      "method": "filtresiz",
+      "regret": 6.360348075345307,
+      "gain": 0.0
+    },
+    {
+      "record": "118e06",
+      "method": "bant_gecirgen",
+      "regret": 6.5025636751618485,
+      "gain": -0.3901026909972529
+    },
+    {
+      "record": "118e06",
+      "method": "filtresiz",
+      "regret": 9.491180866488634,
+      "gain": 0.0
+    },
+    {
+      "record": "118e06",
+      "method": "bant_gecirgen",
+      "regret": 3.916532587463541,
+      "gain": 2.6055726004366875
+    },
+    {
+      "record": "118e06",
+      "method": "bant_gecirgen",
+      "regret": 3.4491759712811643,
+      "gain": -0.3762045359143329
+    },
+    {
+      "record": "118e06",
+      "method": "bant_gecirgen",
+      "regret": 5.483986729245302,
+      "gain": 2.486708162383003
+    },
+    {
+      "record": "118e06",
+      "method": "bant_gecirgen",
+      "regret": 3.6054341808412005,
+      "gain": 3.455992225558944
+    },
+    {
+      "record": "118e06",
+      "method": "bant_gecirgen",
+      "regret": 1.5983807123649258,
+      "gain": 13.886769010759714
+    },
+    {
+      "record": "118e06",
+      "method": "bant_gecirgen",
+      "regret": 1.4426702091110535,
+      "gain": 0.8184010158648825
+    },
+    {
+      "record": "118e06",
+      "method": "bant_gecirgen",
+      "regret": 4.201350868338074,
+      "gain": 3.542571385139061
+    },
+    {
+      "record": "118e06",
+      "method": "bant_gecirgen",
+      "regret": 0.0,
+      "gain": 15.910038956877296
+    },
+    {
+      "record": "118e06",
+      "method": "bant_gecirgen",
+      "regret": 0.0,
+      "gain": 1.868532316380218
+    },
+    {
+      "record": "118e06",
+      "method": "bant_gecirgen",
+      "regret": 2.923529746007066,
+      "gain": -0.10206807132346718
+    },
+    {
+      "record": "118e06",
+      "method": "bant_gecirgen",
+      "regret": 2.3910715523512422,
+      "gain": 7.280006459205616
+    },
+    {
+      "record": "118e06",
+      "method": "bant_gecirgen",
+      "regret": 5.509888816035115,
+      "gain": 1.0996250512514472
+    },
+    {
+      "record": "118e06",
+      "method": "bant_gecirgen",
+      "regret": 3.7335611592613134,
+      "gain": 1.8758380120069802
+    },
+    {
+      "record": "118e06",
+      "method": "bant_gecirgen",
+      "regret": 2.556639343734311,
+      "gain": 5.923664477775283
+    },
+    {
+      "record": "118e06",
+      "method": "bant_gecirgen",
+      "regret": 0.011796032652615196,
+      "gain": 4.843592533210995
+    },
+    {
+      "record": "118e06",
+      "method": "bant_gecirgen",
+      "regret": 0.714357381721932,
+      "gain": 8.181592101070787
+    },
+    {
+      "record": "118e00",
+      "method": "bant_gecirgen",
+      "regret": 3.6984103048788413,
+      "gain": 7.139181427757396
+    },
+    {
+      "record": "118e00",
+      "method": "bant_gecirgen",
+      "regret": 0.1523114551054121,
+      "gain": 9.474871296517428
+    },
+    {
+      "record": "118e00",
+      "method": "bant_gecirgen",
+      "regret": 2.4906376257268406,
+      "gain": 3.2206090227109527
+    },
+    {
+      "record": "118e00",
+      "method": "bant_gecirgen",
+      "regret": 2.8720991107745455,
+      "gain": 3.872832290681263
+    },
+    {
+      "record": "118e00",
+      "method": "bant_gecirgen",
+      "regret": 0.003784285644655938,
+      "gain": 2.482929650638013
+    },
+    {
+      "record": "118e00",
+      "method": "bant_gecirgen",
+      "regret": 2.665683931781153,
+      "gain": 4.479824551800974
+    },
+    {
+      "record": "118e00",
+      "method": "bant_gecirgen",
+      "regret": 4.171801448407489,
+      "gain": -0.7318956154782654
+    },
+    {
+      "record": "118e00",
+      "method": "bant_gecirgen",
+      "regret": 1.0100253177478216,
+      "gain": 11.300444517486032
+    },
+    {
+      "record": "118e00",
+      "method": "bant_gecirgen",
+      "regret": 6.517921062014146,
+      "gain": 1.8323529664061269
+    },
+    {
+      "record": "118e00",
+      "method": "bant_gecirgen",
+      "regret": 2.1727076246387327,
+      "gain": -1.3545501717749104
+    },
+    {
+      "record": "118e00",
+      "method": "bant_gecirgen",
+      "regret": 8.122236764983953,
+      "gain": -2.736657990745851
+    },
+    {
+      "record": "118e00",
+      "method": "bant_gecirgen",
+      "regret": 5.540476550425077,
+      "gain": 2.5333535401480525
+    },
+    {
+      "record": "118e00",
+      "method": "bant_gecirgen",
+      "regret": 1.0859627310450914,
+      "gain": 16.049734787649893
+    },
+    {
+      "record": "118e00",
+      "method": "bant_gecirgen",
+      "regret": 0.158449038446836,
+      "gain": 4.09437948173078
+    },
+    {
+      "record": "118e00",
+      "method": "bant_gecirgen",
+      "regret": 4.389027799245765,
+      "gain": -0.20242274746858158
+    },
+    {
+      "record": "118e00",
+      "method": "bant_gecirgen",
+      "regret": 0.010279034233663609,
+      "gain": 12.725922975628302
+    },
+    {
+      "record": "118e00",
+      "method": "bant_gecirgen",
+      "regret": 0.0,
+      "gain": 4.779262120235991
+    },
+    {
+      "record": "118e00",
+      "method": "bant_gecirgen",
+      "regret": 5.895427279799652,
+      "gain": 0.11670110666494793
+    },
+    {
+      "record": "118e00",
+      "method": "bant_gecirgen",
+      "regret": 4.990618734264107,
+      "gain": -1.05047020022716
+    },
+    {
+      "record": "118e00",
+      "method": "bant_gecirgen",
+      "regret": 5.554217540651738,
+      "gain": -1.415127987192058
+    },
+    {
+      "record": "118e00",
+      "method": "bant_gecirgen",
+      "regret": 4.9918301370813225,
+      "gain": 3.8708510832537755
+    },
+    {
+      "record": "118e00",
+      "method": "bant_gecirgen",
+      "regret": 5.6052692179882015,
+      "gain": 7.813654205619727
+    },
+    {
+      "record": "118e00",
+      "method": "bant_gecirgen",
+      "regret": 1.9202932384392852,
+      "gain": 1.1660614490462855
+    },
+    {
+      "record": "118e00",
+      "method": "bant_gecirgen",
+      "regret": 0.14688095248811806,
+      "gain": 9.40024829829418
+    },
+    {
+      "record": "118e_6",
+      "method": "bant_gecirgen",
+      "regret": 3.744081892449419,
+      "gain": 8.161660896632295
+    },
+    {
+      "record": "118e_6",
+      "method": "bant_gecirgen",
+      "regret": 12.575669716921581,
+      "gain": 18.2288032628585
+    },
+    {
+      "record": "118e_6",
+      "method": "bant_gecirgen",
+      "regret": 3.997494605694577,
+      "gain": 4.471799727239478
+    },
+    {
+      "record": "118e_6",
+      "method": "bant_gecirgen",
+      "regret": 1.6120604663754285,
+      "gain": 23.508473468150296
+    },
+    {
+      "record": "118e_6",
+      "method": "bant_gecirgen",
+      "regret": 0.013797298302414163,
+      "gain": 9.798497126182127
+    },
+    {
+      "record": "118e_6",
+      "method": "bant_gecirgen",
+      "regret": 0.8692966513058451,
+      "gain": 8.989611828849412
+    },
+    {
+      "record": "118e_6",
+      "method": "bant_gecirgen",
+      "regret": 4.4119918450522135,
+      "gain": 8.780634206231603
+    },
+    {
+      "record": "118e_6",
+      "method": "bant_gecirgen",
+      "regret": 0.07565772162548967,
+      "gain": 17.42352972571414
+    },
+    {
+      "record": "118e_6",
+      "method": "bant_gecirgen",
+      "regret": 9.722160880063555,
+      "gain": 6.69567721361615
+    },
+    {
+      "record": "118e_6",
+      "method": "bant_gecirgen",
+      "regret": 0.02169861132706785,
+      "gain": 9.98582096462517
+    },
+    {
+      "record": "118e_6",
+      "method": "filtresiz",
+      "regret": 5.379404051997135,
+      "gain": 0.0
+    },
+    {
+      "record": "118e_6",
+      "method": "bant_gecirgen",
+      "regret": 7.370201352282468,
+      "gain": 2.9409524932166455
+    },
+    {
+      "record": "118e_6",
+      "method": "bant_gecirgen",
+      "regret": 2.484348277654952,
+      "gain": 18.80002203481328
+    },
+    {
+      "record": "118e_6",
+      "method": "bant_gecirgen",
+      "regret": 0.021516477995614736,
+      "gain": 7.115193920472919
+    },
+    {
+      "record": "118e_6",
+      "method": "bant_gecirgen",
+      "regret": 4.851256314678913,
+      "gain": -3.279846674741588
+    },
+    {
+      "record": "118e_6",
+      "method": "bant_gecirgen",
+      "regret": 0.01375031084322842,
+      "gain": 26.623180351485615
+    },
+    {
+      "record": "118e_6",
+      "method": "bant_gecirgen",
+      "regret": 4.628655472716069,
+      "gain": -1.8958856619502953
+    },
+    {
+      "record": "118e_6",
+      "method": "bant_gecirgen",
+      "regret": 11.434731133547423,
+      "gain": -4.533099679210242
+    },
+    {
+      "record": "118e_6",
+      "method": "bant_gecirgen",
+      "regret": 6.625584261230067,
+      "gain": 18.36430269250932
+    },
+    {
+      "record": "118e_6",
+      "method": "bant_gecirgen",
+      "regret": 1.3030785474357884,
+      "gain": 12.682704827141947
+    },
+    {
+      "record": "118e_6",
+      "method": "bant_gecirgen",
+      "regret": 1.6267105836289488,
+      "gain": 8.15910182314289
+    },
+    {
+      "record": "118e_6",
+      "method": "bant_gecirgen",
+      "regret": 0.04477100425264524,
+      "gain": 30.013382558337277
+    },
+    {
+      "record": "118e_6",
+      "method": "bant_gecirgen",
+      "regret": 8.766623144128111,
+      "gain": 6.929919615041548
+    },
+    {
+      "record": "118e_6",
+      "method": "bant_gecirgen",
+      "regret": 6.825244201555627,
+      "gain": 14.750951809970509
+    },
+    {
+      "record": "119e24",
+      "method": "filtresiz",
+      "regret": 0.0,
+      "gain": 0.0
+    },
+    {
+      "record": "119e24",
+      "method": "filtresiz",
+      "regret": 0.10939020355410278,
+      "gain": 0.0
+    },
+    {
+      "record": "119e24",
+      "method": "filtresiz",
+      "regret": 0.18408109066904466,
+      "gain": 0.0
+    },
+    {
+      "record": "119e24",
+      "method": "filtresiz",
+      "regret": 1.1884643758341689,
+      "gain": 0.0
+    },
+    {
+      "record": "119e24",
+      "method": "filtresiz",
+      "regret": 0.0,
+      "gain": 0.0
+    },
+    {
+      "record": "119e24",
+      "method": "filtresiz",
+      "regret": 0.0,
+      "gain": 0.0
+    },
+    {
+      "record": "119e24",
+      "method": "filtresiz",
+      "regret": 0.12497290943163364,
+      "gain": 0.0
+    },
+    {
+      "record": "119e24",
+      "method": "filtresiz",
+      "regret": 2.5345177358692537,
+      "gain": 0.0
+    },
+    {
+      "record": "119e24",
+      "method": "filtresiz",
+      "regret": 0.0,
+      "gain": 0.0
+    },
+    {
+      "record": "119e24",
+      "method": "filtresiz",
+      "regret": 0.0,
+      "gain": 0.0
+    },
+    {
+      "record": "119e24",
+      "method": "filtresiz",
+      "regret": 2.206526564364901,
+      "gain": 0.0
+    },
+    {
+      "record": "119e24",
+      "method": "filtresiz",
+      "regret": 0.1207730860431191,
+      "gain": 0.0
+    },
+    {
+      "record": "119e24",
+      "method": "bant_gecirgen",
+      "regret": 2.7771198300216184,
+      "gain": 3.6523373863409585
+    },
+    {
+      "record": "119e24",
+      "method": "filtresiz",
+      "regret": 0.0,
+      "gain": 0.0
+    },
+    {
+      "record": "119e24",
+      "method": "filtresiz",
+      "regret": 0.057192585694291864,
+      "gain": 0.0
+    },
+    {
+      "record": "119e24",
+      "method": "filtresiz",
+      "regret": 0.0,
+      "gain": 0.0
+    },
+    {
+      "record": "119e24",
+      "method": "filtresiz",
+      "regret": 0.0,
+      "gain": 0.0
+    },
+    {
+      "record": "119e24",
+      "method": "filtresiz",
+      "regret": 0.06805403318879044,
+      "gain": 0.0
+    },
+    {
+      "record": "119e24",
+      "method": "filtresiz",
+      "regret": 0.2189178523346733,
+      "gain": 0.0
+    },
+    {
+      "record": "119e24",
+      "method": "filtresiz",
+      "regret": 0.005433697324141562,
+      "gain": 0.0
+    },
+    {
+      "record": "119e24",
+      "method": "filtresiz",
+      "regret": 0.16452946732773377,
+      "gain": 0.0
+    },
+    {
+      "record": "119e24",
+      "method": "filtresiz",
+      "regret": 0.0,
+      "gain": 0.0
+    },
+    {
+      "record": "119e24",
+      "method": "filtresiz",
+      "regret": 0.0,
+      "gain": 0.0
+    },
+    {
+      "record": "119e24",
+      "method": "filtresiz",
+      "regret": 0.0,
+      "gain": 0.0
+    },
+    {
+      "record": "119e18",
+      "method": "filtresiz",
+      "regret": 0.168667535122335,
+      "gain": 0.0
+    },
+    {
+      "record": "119e18",
+      "method": "filtresiz",
+      "regret": 3.6629262808807566,
+      "gain": 0.0
+    },
+    {
+      "record": "119e18",
+      "method": "filtresiz",
+      "regret": 0.8992285379884342,
+      "gain": 0.0
+    },
+    {
+      "record": "119e18",
+      "method": "filtresiz",
+      "regret": 1.5111378229133017,
+      "gain": 0.0
+    },
+    {
+      "record": "119e18",
+      "method": "filtresiz",
+      "regret": 1.299239397571075,
+      "gain": 0.0
+    },
+    {
+      "record": "119e18",
+      "method": "filtresiz",
+      "regret": 0.4805187107094082,
+      "gain": 0.0
+    },
+    {
+      "record": "119e18",
+      "method": "filtresiz",
+      "regret": 2.3899766865397565,
+      "gain": 0.0
+    },
+    {
+      "record": "119e18",
+      "method": "bant_gecirgen",
+      "regret": 1.0837759288595583,
+      "gain": 2.6617187495714094
+    },
+    {
+      "record": "119e18",
+      "method": "filtresiz",
+      "regret": 1.3382542019574224,
+      "gain": 0.0
+    },
+    {
+      "record": "119e18",
+      "method": "filtresiz",
+      "regret": 1.825087158766081,
+      "gain": 0.0
+    },
+    {
+      "record": "119e18",
+      "method": "filtresiz",
+      "regret": 3.0168492917591285,
+      "gain": 0.0
+    },
+    {
+      "record": "119e18",
+      "method": "filtresiz",
+      "regret": 3.088935029622238,
+      "gain": 0.0
+    },
+    {
+      "record": "119e18",
+      "method": "bant_gecirgen",
+      "regret": 2.0170633819319272,
+      "gain": 7.225493883257107
+    },
+    {
+      "record": "119e18",
+      "method": "filtresiz",
+      "regret": 0.6253239190601665,
+      "gain": 0.0
+    },
+    {
+      "record": "119e18",
+      "method": "filtresiz",
+      "regret": 3.6562717866601986,
+      "gain": 0.0
+    },
+    {
+      "record": "119e18",
+      "method": "filtresiz",
+      "regret": 3.006202774581844,
+      "gain": 0.0
+    },
+    {
+      "record": "119e18",
+      "method": "filtresiz",
+      "regret": 0.0,
+      "gain": 0.0
+    },
+    {
+      "record": "119e18",
+      "method": "filtresiz",
+      "regret": 0.10158904152174664,
+      "gain": 0.0
+    },
+    {
+      "record": "119e18",
+      "method": "filtresiz",
+      "regret": 0.5088978601447698,
+      "gain": 0.0
+    },
+    {
+      "record": "119e18",
+      "method": "filtresiz",
+      "regret": 1.2205227034381902,
+      "gain": 0.0
+    },
+    {
+      "record": "119e18",
+      "method": "filtresiz",
+      "regret": 2.9775445972837926,
+      "gain": 0.0
+    },
+    {
+      "record": "119e18",
+      "method": "bant_gecirgen",
+      "regret": 3.661150157932413,
+      "gain": -3.4242373656269924
+    },
+    {
+      "record": "119e18",
+      "method": "filtresiz",
+      "regret": 1.1721057791495424,
+      "gain": 0.0
+    },
+    {
+      "record": "119e18",
+      "method": "filtresiz",
+      "regret": 0.1260043045756376,
+      "gain": 0.0
+    },
+    {
+      "record": "119e12",
+      "method": "filtresiz",
+      "regret": 1.8506691956150174,
+      "gain": 0.0
+    },
+    {
+      "record": "119e12",
+      "method": "bant_gecirgen",
+      "regret": 1.4336496943095536,
+      "gain": 5.21117868503465
+    },
+    {
+      "record": "119e12",
+      "method": "bant_gecirgen",
+      "regret": 0.6105095659349407,
+      "gain": 3.1657259956439954
+    },
+    {
+      "record": "119e12",
+      "method": "bant_gecirgen",
+      "regret": 0.8184376085591722,
+      "gain": 0.2501678200195263
+    },
+    {
+      "record": "119e12",
+      "method": "filtresiz",
+      "regret": 2.0633606082654783,
+      "gain": 0.0
+    },
+    {
+      "record": "119e12",
+      "method": "filtresiz",
+      "regret": 1.8409527685523115,
+      "gain": 0.0
+    },
+    {
+      "record": "119e12",
+      "method": "filtresiz",
+      "regret": 4.696133721828295,
+      "gain": 0.0
+    },
+    {
+      "record": "119e12",
+      "method": "filtresiz",
+      "regret": 4.516045627895338,
+      "gain": 0.0
+    },
+    {
+      "record": "119e12",
+      "method": "filtresiz",
+      "regret": 3.0993081419009822,
+      "gain": 0.0
+    },
+    {
+      "record": "119e12",
+      "method": "bant_gecirgen",
+      "regret": 1.8069273520612381,
+      "gain": 1.787518610266882
+    },
+    {
+      "record": "119e12",
+      "method": "filtresiz",
+      "regret": 3.5172070928783006,
+      "gain": 0.0
+    },
+    {
+      "record": "119e12",
+      "method": "bant_gecirgen",
+      "regret": 1.4488479552754505,
+      "gain": 4.2332555188792105
+    },
+    {
+      "record": "119e12",
+      "method": "bant_gecirgen",
+      "regret": 2.198863686927878,
+      "gain": 9.701686158061964
+    },
+    {
+      "record": "119e12",
+      "method": "filtresiz",
+      "regret": 1.095758503375476,
+      "gain": 0.0
+    },
+    {
+      "record": "119e12",
+      "method": "filtresiz",
+      "regret": 6.061705243903878,
+      "gain": 0.0
+    },
+    {
+      "record": "119e12",
+      "method": "filtresiz",
+      "regret": 5.871670753710239,
+      "gain": 0.0
+    },
+    {
+      "record": "119e12",
+      "method": "bant_gecirgen",
+      "regret": 0.5272165201297168,
+      "gain": 0.408593383730242
+    },
+    {
+      "record": "119e12",
+      "method": "bant_gecirgen",
+      "regret": 1.2828506599349416,
+      "gain": -1.0298684256583717
+    },
+    {
+      "record": "119e12",
+      "method": "bant_gecirgen",
+      "regret": 0.1027946964942692,
+      "gain": 1.364557274923725
+    },
+    {
+      "record": "119e12",
+      "method": "filtresiz",
+      "regret": 2.1447823211294565,
+      "gain": 0.0
+    },
+    {
+      "record": "119e12",
+      "method": "filtresiz",
+      "regret": 4.922546521732276,
+      "gain": 0.0
+    },
+    {
+      "record": "119e12",
+      "method": "bant_gecirgen",
+      "regret": 1.0299775049845832,
+      "gain": 1.3648747363093454
+    },
+    {
+      "record": "119e12",
+      "method": "bant_gecirgen",
+      "regret": 0.9010891648745811,
+      "gain": 1.9633233290657623
+    },
+    {
+      "record": "119e12",
+      "method": "bant_gecirgen",
+      "regret": 0.005373501964327065,
+      "gain": 3.8630060132770248
+    },
+    {
+      "record": "119e06",
+      "method": "bant_gecirgen",
+      "regret": 0.009328104336708165,
+      "gain": 4.024369029402582
+    },
+    {
+      "record": "119e06",
+      "method": "bant_gecirgen",
+      "regret": 1.8856829333547447,
+      "gain": 8.03940992854771
+    },
+    {
+      "record": "119e06",
+      "method": "bant_gecirgen",
+      "regret": 0.6135298496108592,
+      "gain": 5.380744661815827
+    },
+    {
+      "record": "119e06",
+      "method": "bant_gecirgen",
+      "regret": 1.7912318220712642,
+      "gain": -0.7824849626324344
+    },
+    {
+      "record": "119e06",
+      "method": "bant_gecirgen",
+      "regret": 1.7148775603026092,
+      "gain": 1.1172278069813437
+    },
+    {
+      "record": "119e06",
+      "method": "bant_gecirgen",
+      "regret": 0.1679224388693612,
+      "gain": 2.2269386547590244
+    },
+    {
+      "record": "119e06",
+      "method": "bant_gecirgen",
+      "regret": 4.234405847156626,
+      "gain": 1.95981456607851
+    },
+    {
+      "record": "119e06",
+      "method": "filtresiz",
+      "regret": 5.3611890528437165,
+      "gain": 0.0
+    },
+    {
+      "record": "119e06",
+      "method": "bant_gecirgen",
+      "regret": 0.5041536593291482,
+      "gain": 4.907155765892142
+    },
+    {
+      "record": "119e06",
+      "method": "bant_gecirgen",
+      "regret": 1.447689932803243,
+      "gain": 3.925739378565156
+    },
+    {
+      "record": "119e06",
+      "method": "bant_gecirgen",
+      "regret": 4.140005132076858,
+      "gain": -1.3443451600764327
+    },
+    {
+      "record": "119e06",
+      "method": "bant_gecirgen",
+      "regret": 2.442642306406513,
+      "gain": 4.819143171052829
+    },
+    {
+      "record": "119e06",
+      "method": "filtresiz",
+      "regret": 16.063423773767365,
+      "gain": 0.0
+    },
+    {
+      "record": "119e06",
+      "method": "filtresiz",
+      "regret": 1.7563084627485264,
+      "gain": 0.0
+    },
+    {
+      "record": "119e06",
+      "method": "bant_gecirgen",
+      "regret": 2.3197748145136137,
+      "gain": 7.158561422127978
+    },
+    {
+      "record": "119e06",
+      "method": "bant_gecirgen",
+      "regret": 0.17702712600959103,
+      "gain": 8.727749997167704
+    },
+    {
+      "record": "119e06",
+      "method": "bant_gecirgen",
+      "regret": 0.0,
+      "gain": 0.3632194245123177
+    },
+    {
+      "record": "119e06",
+      "method": "bant_gecirgen",
+      "regret": 1.9005868057583943,
+      "gain": -1.2073906269680648
+    },
+    {
+      "record": "119e06",
+      "method": "bant_gecirgen",
+      "regret": 1.0524775762722536,
+      "gain": 1.9784048538014893
+    },
+    {
+      "record": "119e06",
+      "method": "bant_gecirgen",
+      "regret": 1.798247604786937,
+      "gain": 1.1021894364864373
+    },
+    {
+      "record": "119e06",
+      "method": "bant_gecirgen",
+      "regret": 4.488827654622668,
+      "gain": 2.2863576008958937
+    },
+    {
+      "record": "119e06",
+      "method": "bant_gecirgen",
+      "regret": 1.165466743510783,
+      "gain": 4.617138993613358
+    },
+    {
+      "record": "119e06",
+      "method": "bant_gecirgen",
+      "regret": 1.5857642034227846,
+      "gain": 2.5630694908144447
+    },
+    {
+      "record": "119e06",
+      "method": "bant_gecirgen",
+      "regret": 0.6121472829729697,
+      "gain": 5.705403785300724
+    },
+    {
+      "record": "119e00",
+      "method": "bant_gecirgen",
+      "regret": 0.008427786589772168,
+      "gain": 6.227568149492803
+    },
+    {
+      "record": "119e00",
+      "method": "bant_gecirgen",
+      "regret": 1.8071900476719396,
+      "gain": 13.497167668757072
+    },
+    {
+      "record": "119e00",
+      "method": "bant_gecirgen",
+      "regret": 2.616400837925916,
+      "gain": 8.39611363187937
+    },
+    {
+      "record": "119e00",
+      "method": "bant_gecirgen",
+      "regret": 3.3912689478982827,
+      "gain": -2.196080004782594
+    },
+    {
+      "record": "119e00",
+      "method": "bant_gecirgen",
+      "regret": 4.819986318534298,
+      "gain": -0.3007405406254833
+    },
+    {
+      "record": "119e00",
+      "method": "bant_gecirgen",
+      "regret": 0.1599869886311751,
+      "gain": 4.15259638120607
+    },
+    {
+      "record": "119e00",
+      "method": "bant_gecirgen",
+      "regret": 6.589976548955484,
+      "gain": -0.8070889366353278
+    },
+    {
+      "record": "119e00",
+      "method": "bant_gecirgen",
+      "regret": 4.91042837271061,
+      "gain": 1.3613313237361204
+    },
+    {
+      "record": "119e00",
+      "method": "bant_gecirgen",
+      "regret": 0.48634490619362225,
+      "gain": 8.866931483645452
+    },
+    {
+      "record": "119e00",
+      "method": "bant_gecirgen",
+      "regret": 3.997741910407676,
+      "gain": 6.6955866560920185
+    },
+    {
+      "record": "119e00",
+      "method": "filtresiz",
+      "regret": 2.5941558866102135,
+      "gain": 0.0
+    },
+    {
+      "record": "119e00",
+      "method": "bant_gecirgen",
+      "regret": 4.063405909145977,
+      "gain": 5.2267440932909786
+    },
+    {
+      "record": "119e00",
+      "method": "filtresiz",
+      "regret": 20.155424966262412,
+      "gain": 0.0
+    },
+    {
+      "record": "119e00",
+      "method": "bant_gecirgen",
+      "regret": 4.882605808091183,
+      "gain": -1.8411835509523833
+    },
+    {
+      "record": "119e00",
+      "method": "bant_gecirgen",
+      "regret": 1.8569769176979918,
+      "gain": 10.28197538647323
+    },
+    {
+      "record": "119e00",
+      "method": "bant_gecirgen",
+      "regret": 0.0,
+      "gain": 13.421011905440118
+    },
+    {
+      "record": "119e00",
+      "method": "bant_gecirgen",
+      "regret": 0.0,
+      "gain": 0.5169423400231334
+    },
+    {
+      "record": "119e00",
+      "method": "bant_gecirgen",
+      "regret": 3.239324536721112,
+      "gain": -1.887260330871026
+    },
+    {
+      "record": "119e00",
+      "method": "bant_gecirgen",
+      "regret": 4.632108042648355,
+      "gain": 2.4664663903110835
+    },
+    {
+      "record": "119e00",
+      "method": "bant_gecirgen",
+      "regret": 3.823355820408537,
+      "gain": 0.46847378484824986
+    },
+    {
+      "record": "119e00",
+      "method": "bant_gecirgen",
+      "regret": 6.941365132644464,
+      "gain": 3.674783022326359
+    },
+    {
+      "record": "119e00",
+      "method": "bant_gecirgen",
+      "regret": 0.17436512479828004,
+      "gain": 4.251861647381915
+    },
+    {
+      "record": "119e00",
+      "method": "bant_gecirgen",
+      "regret": 1.7021031690157322,
+      "gain": 2.8253661875502054
+    },
+    {
+      "record": "119e00",
+      "method": "bant_gecirgen",
+      "regret": 1.9381215245661139,
+      "gain": 6.806596139314667
+    },
+    {
+      "record": "119e_6",
+      "method": "bant_gecirgen",
+      "regret": 0.06112423023117941,
+      "gain": 9.558099516241455
+    },
+    {
+      "record": "119e_6",
+      "method": "bant_gecirgen",
+      "regret": 3.26755618749133,
+      "gain": 12.5127409575875
+    },
+    {
+      "record": "119e_6",
+      "method": "bant_gecirgen",
+      "regret": 5.97040345101896,
+      "gain": 4.4596298965372085
+    },
+    {
+      "record": "119e_6",
+      "method": "bant_gecirgen",
+      "regret": 7.810703564803752,
+      "gain": -6.345224392810465
+    },
+    {
+      "record": "119e_6",
+      "method": "bant_gecirgen",
+      "regret": 10.46086866069091,
+      "gain": 1.6355337315822425
+    },
+    {
+      "record": "119e_6",
+      "method": "bant_gecirgen",
+      "regret": 0.4377100451459164,
+      "gain": 3.874430710605438
+    },
+    {
+      "record": "119e_6",
+      "method": "bant_gecirgen",
+      "regret": 14.705382471847575,
+      "gain": -1.3128733115513285
+    },
+    {
+      "record": "119e_6",
+      "method": "bant_gecirgen",
+      "regret": 5.609084882720623,
+      "gain": -0.5309731055078863
+    },
+    {
+      "record": "119e_6",
+      "method": "bant_gecirgen",
+      "regret": 0.0,
+      "gain": 9.252541798678422
+    },
+    {
+      "record": "119e_6",
+      "method": "bant_gecirgen",
+      "regret": 5.4835273562430835,
+      "gain": -3.1766064660523483
+    },
+    {
+      "record": "119e_6",
+      "method": "bant_gecirgen",
+      "regret": 5.092210083659431,
+      "gain": -4.260027130829016
+    },
+    {
+      "record": "119e_6",
+      "method": "bant_gecirgen",
+      "regret": 6.140843376541575,
+      "gain": 3.4443796242584774
+    },
+    {
+      "record": "119e_6",
+      "method": "bant_gecirgen",
+      "regret": 6.231378060161596,
+      "gain": 4.247925379971726
+    },
+    {
+      "record": "119e_6",
+      "method": "bant_gecirgen",
+      "regret": 9.558408052449547,
+      "gain": -3.7593216353138494
+    },
+    {
+      "record": "119e_6",
+      "method": "bant_gecirgen",
+      "regret": 1.4403831816748571,
+      "gain": 13.916486525225814
+    },
+    {
+      "record": "119e_6",
+      "method": "bant_gecirgen",
+      "regret": 0.0,
+      "gain": 10.08714778054716
+    },
+    {
+      "record": "119e_6",
+      "method": "bant_gecirgen",
+      "regret": 0.0,
+      "gain": 0.15257293193786126
+    },
+    {
+      "record": "119e_6",
+      "method": "bant_gecirgen",
+      "regret": 6.154800532786318,
+      "gain": -4.023100407555496
+    },
+    {
+      "record": "119e_6",
+      "method": "bant_gecirgen",
+      "regret": 3.7952870152713203,
+      "gain": -3.203081214514949
+    },
+    {
+      "record": "119e_6",
+      "method": "bant_gecirgen",
+      "regret": 3.8007297472665336,
+      "gain": -1.6502590791408558
+    },
+    {
+      "record": "119e_6",
+      "method": "bant_gecirgen",
+      "regret": 5.728723679770923,
+      "gain": 1.2298159019742627
+    },
+    {
+      "record": "119e_6",
+      "method": "bant_gecirgen",
+      "regret": 0.7617379174366619,
+      "gain": 4.575510101897422
+    },
+    {
+      "record": "119e_6",
+      "method": "bant_gecirgen",
+      "regret": 2.9803196161036922,
+      "gain": -2.499667251383599
+    },
+    {
+      "record": "119e_6",
+      "method": "bant_gecirgen",
+      "regret": 3.2121859221638758,
+      "gain": 6.810643449077894
+    }
+  ]
+}

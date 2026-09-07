@@ -147,7 +147,9 @@ def _yuksek_frekans_gucu(frekanslar, psd, fs, sebeke_frekansi):
         )
     if not np.any(maske):
         return 0.0
-    return float(np.trapezoid(psd[maske], frekanslar[maske]))
+    # Çıkarılmış şebeke bantlarının iki ucunu birleştirip boşluğu tekrar
+    # entegre etmeyin. Welch'in eşit aralıklı binlerini diğer bantlar gibi topla.
+    return float(np.sum(psd[maske]) * (frekanslar[1] - frekanslar[0]))
 
 
 def _referans_oznitelikleri(kayit, sinyal, fs, sebeke_frekansi):

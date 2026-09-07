@@ -1,0 +1,647 @@
+{
+  "groups": {
+    "egitim": [
+      "100",
+      "101",
+      "103",
+      "105",
+      "106",
+      "108",
+      "109",
+      "111",
+      "112",
+      "113",
+      "115",
+      "116"
+    ],
+    "dogrulama": [
+      "117",
+      "121",
+      "122"
+    ],
+    "test": [
+      "203",
+      "205",
+      "207"
+    ]
+  },
+  "files": [
+    {
+      "name": "mitdb/100.hea",
+      "url": "https://physionet.org/files/mitdb/1.0.0/100.hea",
+      "sha256": "60ebc904c7bf3e04d142638d3fd5c903e8dc9f10f1ea3264e07926aa089ee75e",
+      "bytes": 143
+    },
+    {
+      "name": "mitdb/100.dat",
+      "url": "https://physionet.org/files/mitdb/1.0.0/100.dat",
+      "sha256": "b2ea3c250e56e48f4b7b90697832b8ecd1afa1e0bb31f2dcfea4ed6e1075a639",
+      "bytes": 1950000
+    },
+    {
+      "name": "mitdb/100.atr",
+      "url": "https://physionet.org/files/mitdb/1.0.0/100.atr",
+      "sha256": "8d8a5349fb16638ebbf649f1779d12e96d91b736b2aafe59db43719ae583d471",
+      "bytes": 4558
+    },
+    {
+      "name": "mitdb/101.hea",
+      "url": "https://physionet.org/files/mitdb/1.0.0/101.hea",
+      "sha256": "d5f02fbe8673fa05465442191b98ca0d28a1670e7ef0e83fb9ef8723113a311c",
+      "bytes": 131
+    },
+    {
+      "name": "mitdb/101.dat",
+      "url": "https://physionet.org/files/mitdb/1.0.0/101.dat",
+      "sha256": "698d1ea6f472d23ca50317c72c96cda2698badd8578220ed0380cdf241e39006",
+      "bytes": 1950000
+    },
+    {
+      "name": "mitdb/101.atr",
+      "url": "https://physionet.org/files/mitdb/1.0.0/101.atr",
+      "sha256": "441cdd6486cfdf4c53e344d1048ab81296773e7058d53069022adc68543a0663",
+      "bytes": 3768
+    },
+    {
+      "name": "mitdb/103.hea",
+      "url": "https://physionet.org/files/mitdb/1.0.0/103.hea",
+      "sha256": "3da9706fc27cc5d627a31b04b74b908ac0b6e061843a87cbd57801e5ea0fed7b",
+      "bytes": 142
+    },
+    {
+      "name": "mitdb/103.dat",
+      "url": "https://physionet.org/files/mitdb/1.0.0/103.dat",
+      "sha256": "f7994f0bd196730779998b4bddf26cb47f396599fb370a08b5cb29a3ac4d555d",
+      "bytes": 1950000
+    },
+    {
+      "name": "mitdb/103.atr",
+      "url": "https://physionet.org/files/mitdb/1.0.0/103.atr",
+      "sha256": "392ce37fbc7e89b3f14998e197a844f23cce6a3db6edaa71b4b49bf3ca5b6596",
+      "bytes": 4196
+    },
+    {
+      "name": "mitdb/105.hea",
+      "url": "https://physionet.org/files/mitdb/1.0.0/105.hea",
+      "sha256": "9a024eebf8e9baf630308815e689d7e3eab471ab0069db6aded127c396418d48",
+      "bytes": 258
+    },
+    {
+      "name": "mitdb/105.dat",
+      "url": "https://physionet.org/files/mitdb/1.0.0/105.dat",
+      "sha256": "fcd0153dfea69c749194bb73de7db124588857cfa2f6aecb72754894c8afde02",
+      "bytes": 1950000
+    },
+    {
+      "name": "mitdb/105.atr",
+      "url": "https://physionet.org/files/mitdb/1.0.0/105.atr",
+      "sha256": "278d534c1ad952a6d41db963b6b2b00be070d8dd5fa66545caa5c18edcc36497",
+      "bytes": 5638
+    },
+    {
+      "name": "mitdb/106.hea",
+      "url": "https://physionet.org/files/mitdb/1.0.0/106.hea",
+      "sha256": "ad5ed3ee5603926a07a09f0d0c9e2a7ff10a705dbafcde3d185317730a8839ab",
+      "bytes": 158
+    },
+    {
+      "name": "mitdb/106.dat",
+      "url": "https://physionet.org/files/mitdb/1.0.0/106.dat",
+      "sha256": "c017bc18b95b1f970bca143a044ee5d54168648b541e47aa656f2737a59c1202",
+      "bytes": 1950000
+    },
+    {
+      "name": "mitdb/106.atr",
+      "url": "https://physionet.org/files/mitdb/1.0.0/106.atr",
+      "sha256": "585347e6d1bd3ad89cdb52cb80945878a5e51026d81f871a376bb6e13936f7fa",
+      "bytes": 5476
+    },
+    {
+      "name": "mitdb/108.hea",
+      "url": "https://physionet.org/files/mitdb/1.0.0/108.hea",
+      "sha256": "1c461d963db1883589a975daa80b4104eee6cabb2f5cfec3e0d63b78e7a6a405",
+      "bytes": 311
+    },
+    {
+      "name": "mitdb/108.dat",
+      "url": "https://physionet.org/files/mitdb/1.0.0/108.dat",
+      "sha256": "229a4ef62679dc5c6ea781bfbaec2bd784151fc9f9517f4cdecd533a9431eb20",
+      "bytes": 1950000
+    },
+    {
+      "name": "mitdb/108.atr",
+      "url": "https://physionet.org/files/mitdb/1.0.0/108.atr",
+      "sha256": "ea227008ac3bc4ada87807117909e77ae0643d5a8bc09f32b9096a35f140cbf3",
+      "bytes": 3742
+    },
+    {
+      "name": "mitdb/109.hea",
+      "url": "https://physionet.org/files/mitdb/1.0.0/109.hea",
+      "sha256": "3b21402a9a096acb6a2199b25681e40b0dd201494cb023ded514cd9726bb7fad",
+      "bytes": 195
+    },
+    {
+      "name": "mitdb/109.dat",
+      "url": "https://physionet.org/files/mitdb/1.0.0/109.dat",
+      "sha256": "267afd6ced7a1fd5a8bcd21fcc2b83287e37e3ef57f32e8a0fe39a6e021951cd",
+      "bytes": 1950000
+    },
+    {
+      "name": "mitdb/109.atr",
+      "url": "https://physionet.org/files/mitdb/1.0.0/109.atr",
+      "sha256": "2eef456587bab17263a126063321c040affa29bc4ccfdf2a2bc7fe50709fa1b8",
+      "bytes": 5080
+    },
+    {
+      "name": "mitdb/111.hea",
+      "url": "https://physionet.org/files/mitdb/1.0.0/111.hea",
+      "sha256": "9e635a715d6cc44a716a7a73c6dd365bd94099f94e63accb2a65c5b25b4b69b5",
+      "bytes": 285
+    },
+    {
+      "name": "mitdb/111.dat",
+      "url": "https://physionet.org/files/mitdb/1.0.0/111.dat",
+      "sha256": "8372d98ae59fbfd023502a9d0fc03fb5383083da92584b964484e18593e08485",
+      "bytes": 1950000
+    },
+    {
+      "name": "mitdb/111.atr",
+      "url": "https://physionet.org/files/mitdb/1.0.0/111.atr",
+      "sha256": "372ed78bb0bbe7d5d9dc7e676c03d72530729775b5cfa94501485329fc47b8cb",
+      "bytes": 4284
+    },
+    {
+      "name": "mitdb/112.hea",
+      "url": "https://physionet.org/files/mitdb/1.0.0/112.hea",
+      "sha256": "a78dc4b0907b3db806395cff76b3a2e9a70e889b9dc3702c7de55aa8b41abd7d",
+      "bytes": 198
+    },
+    {
+      "name": "mitdb/112.dat",
+      "url": "https://physionet.org/files/mitdb/1.0.0/112.dat",
+      "sha256": "3c7af9758687314255b5d946a58d9509d53ecf2a300230684fa8ecf00b774bdb",
+      "bytes": 1950000
+    },
+    {
+      "name": "mitdb/112.atr",
+      "url": "https://physionet.org/files/mitdb/1.0.0/112.atr",
+      "sha256": "69cf7ee24d65a5430162ae9b6452be9d4855c2af47f91976b7f02038ea115002",
+      "bytes": 5118
+    },
+    {
+      "name": "mitdb/113.hea",
+      "url": "https://physionet.org/files/mitdb/1.0.0/113.hea",
+      "sha256": "848ed5243adaf3b53c72b36b1a5a8b5b8cf585a1d78a02e7b25c1d38818d4343",
+      "bytes": 235
+    },
+    {
+      "name": "mitdb/113.dat",
+      "url": "https://physionet.org/files/mitdb/1.0.0/113.dat",
+      "sha256": "f5509b71dabaaa11c53f687ee17aab0071bce3d471e2ab77c71a6434f5b7aacf",
+      "bytes": 1950000
+    },
+    {
+      "name": "mitdb/113.atr",
+      "url": "https://physionet.org/files/mitdb/1.0.0/113.atr",
+      "sha256": "39527d597a246410d2c16f062600c73271a73a7503d49cafd1d17508af4cd432",
+      "bytes": 3600
+    },
+    {
+      "name": "mitdb/115.hea",
+      "url": "https://physionet.org/files/mitdb/1.0.0/115.hea",
+      "sha256": "3212847a692bf3bc5e1dde0343d272e7d56735983276031420060d51d0cdd41c",
+      "bytes": 126
+    },
+    {
+      "name": "mitdb/115.dat",
+      "url": "https://physionet.org/files/mitdb/1.0.0/115.dat",
+      "sha256": "34185efe9889608c76ebfbf5a467d3457970c6d11b77a2bf81b94bcf46e07c41",
+      "bytes": 1950000
+    },
+    {
+      "name": "mitdb/115.atr",
+      "url": "https://physionet.org/files/mitdb/1.0.0/115.atr",
+      "sha256": "4980667b19b7a637729d40762f071b483d69f5431db818cbddc9a8ae64cc4da2",
+      "bytes": 3946
+    },
+    {
+      "name": "mitdb/116.hea",
+      "url": "https://physionet.org/files/mitdb/1.0.0/116.hea",
+      "sha256": "5553273cafa68c106468ddfaa3bd1d6a30daec53cff1642d3592a20110b2edad",
+      "bytes": 158
+    },
+    {
+      "name": "mitdb/116.dat",
+      "url": "https://physionet.org/files/mitdb/1.0.0/116.dat",
+      "sha256": "0ab38cfca76d816673213dcd570504bb3ab02ef76d51540fd7a6075bc580ad85",
+      "bytes": 1950000
+    },
+    {
+      "name": "mitdb/116.atr",
+      "url": "https://physionet.org/files/mitdb/1.0.0/116.atr",
+      "sha256": "abd31e2c878073e67319d5a6fa34923fe117cca02e5c80318378405c853ccbef",
+      "bytes": 4858
+    },
+    {
+      "name": "mitdb/117.hea",
+      "url": "https://physionet.org/files/mitdb/1.0.0/117.hea",
+      "sha256": "452e70b5eb3fe3ebc3fc61284f70b788dbf83bb98f951c2b0bb5f0b95156d06a",
+      "bytes": 127
+    },
+    {
+      "name": "mitdb/117.dat",
+      "url": "https://physionet.org/files/mitdb/1.0.0/117.dat",
+      "sha256": "2ce7de6f20baf4cfef0369f9a13fa53784d18e2da78c11afa1e4c55e8ad1900e",
+      "bytes": 1950000
+    },
+    {
+      "name": "mitdb/117.atr",
+      "url": "https://physionet.org/files/mitdb/1.0.0/117.atr",
+      "sha256": "232beaacf4a4eb4b6d2f2242f01ecae3d2842be1dd0afe890037ae050f91ce63",
+      "bytes": 3090
+    },
+    {
+      "name": "mitdb/118.hea",
+      "url": "https://physionet.org/files/mitdb/1.0.0/118.hea",
+      "sha256": "48a3d0c4e7742ca0e39a2cbb3ea5142a4d41261adbd0bb25651e0fcd9c6aef2b",
+      "bytes": 167
+    },
+    {
+      "name": "mitdb/118.dat",
+      "url": "https://physionet.org/files/mitdb/1.0.0/118.dat",
+      "sha256": "66ea4b70b7d64abd0f49089ae1b8f0f577664c46e5b29ac23b291934e063df15",
+      "bytes": 1950000
+    },
+    {
+      "name": "mitdb/118.atr",
+      "url": "https://physionet.org/files/mitdb/1.0.0/118.atr",
+      "sha256": "77afd5400648d128223d5029a49c442f5abd65ba997f732489cb8eed39d71551",
+      "bytes": 4622
+    },
+    {
+      "name": "mitdb/119.hea",
+      "url": "https://physionet.org/files/mitdb/1.0.0/119.hea",
+      "sha256": "658f01382d7280a06e2f4c06363569d477394a6898c69ee788bb383f6092df63",
+      "bytes": 158
+    },
+    {
+      "name": "mitdb/119.dat",
+      "url": "https://physionet.org/files/mitdb/1.0.0/119.dat",
+      "sha256": "02a286a28e69b441568add915f16a2856b22bab893bf8729ee9654411ed3a5aa",
+      "bytes": 1950000
+    },
+    {
+      "name": "mitdb/119.atr",
+      "url": "https://physionet.org/files/mitdb/1.0.0/119.atr",
+      "sha256": "fd919c8ea20eed4a22fb37984977f30ce48d382eefd2d90934bf947a88e0fd7b",
+      "bytes": 4812
+    },
+    {
+      "name": "mitdb/121.hea",
+      "url": "https://physionet.org/files/mitdb/1.0.0/121.hea",
+      "sha256": "1838d38ff54fed9b831207761d7321682dad0b693f944e4c3a4e6388c46ca6ff",
+      "bytes": 150
+    },
+    {
+      "name": "mitdb/121.dat",
+      "url": "https://physionet.org/files/mitdb/1.0.0/121.dat",
+      "sha256": "679f374a7b2557fed04a4bc5648301ce9bdd38e5a4f13b2e63ebbcf7cb3fb482",
+      "bytes": 1950000
+    },
+    {
+      "name": "mitdb/121.atr",
+      "url": "https://physionet.org/files/mitdb/1.0.0/121.atr",
+      "sha256": "dbda472aa08eeb6bbbf775b8123e466a7ee57638caecd156407de3141c9fa71c",
+      "bytes": 3774
+    },
+    {
+      "name": "mitdb/122.hea",
+      "url": "https://physionet.org/files/mitdb/1.0.0/122.hea",
+      "sha256": "b43ca64ed2c6e69d15def2c30f8cb2cbf25cb807f9530b1e7d5cfed2fd496f70",
+      "bytes": 221
+    },
+    {
+      "name": "mitdb/122.dat",
+      "url": "https://physionet.org/files/mitdb/1.0.0/122.dat",
+      "sha256": "a700c794bfe23565603d75dc5706915f5436e522802d260e758683d11f5b9e13",
+      "bytes": 1950000
+    },
+    {
+      "name": "mitdb/122.atr",
+      "url": "https://physionet.org/files/mitdb/1.0.0/122.atr",
+      "sha256": "34966d92a94c72126253c0297407cff78e53be1f72c6814e28676bcda8be90de",
+      "bytes": 4970
+    },
+    {
+      "name": "mitdb/203.hea",
+      "url": "https://physionet.org/files/mitdb/1.0.0/203.hea",
+      "sha256": "25b3a3107dd00221b245ef5c23ffdfbd07caaf58e2cf377734f3a947361b26a5",
+      "bytes": 423
+    },
+    {
+      "name": "mitdb/203.dat",
+      "url": "https://physionet.org/files/mitdb/1.0.0/203.dat",
+      "sha256": "5ba7d2237fc838438efd8bb0a3baeffc5de2e70c76e3ab7e401e811ad82f43e0",
+      "bytes": 1950000
+    },
+    {
+      "name": "mitdb/203.atr",
+      "url": "https://physionet.org/files/mitdb/1.0.0/203.atr",
+      "sha256": "2573f948e54a538983a44bf946e3e61cdda60e898b4c65ca8559b57c4877c706",
+      "bytes": 7094
+    },
+    {
+      "name": "mitdb/205.hea",
+      "url": "https://physionet.org/files/mitdb/1.0.0/205.hea",
+      "sha256": "739f76bbcbbfdad1f260a043a5f7106f6e912894065b15ea75bee42af0380a2a",
+      "bytes": 222
+    },
+    {
+      "name": "mitdb/205.dat",
+      "url": "https://physionet.org/files/mitdb/1.0.0/205.dat",
+      "sha256": "8a513c39e6d9a1d732de0b3909a87aa1fcfd4bd55ab5f59a5b810967d252af36",
+      "bytes": 1950000
+    },
+    {
+      "name": "mitdb/205.atr",
+      "url": "https://physionet.org/files/mitdb/1.0.0/205.atr",
+      "sha256": "0ae55e31175b9ba36e09c3b556b15e3e70f254936a2634d5ff341dfb86a74ea9",
+      "bytes": 5436
+    },
+    {
+      "name": "mitdb/207.hea",
+      "url": "https://physionet.org/files/mitdb/1.0.0/207.hea",
+      "sha256": "7645d488d4c304760aae0a709193ffa13692c317b551bcbdcbb37011032178d8",
+      "bytes": 546
+    },
+    {
+      "name": "mitdb/207.dat",
+      "url": "https://physionet.org/files/mitdb/1.0.0/207.dat",
+      "sha256": "139f99250366fbf347cba4d8ea1fbe788f98cb1b93b70f50ccba70122d908605",
+      "bytes": 1950000
+    },
+    {
+      "name": "mitdb/207.atr",
+      "url": "https://physionet.org/files/mitdb/1.0.0/207.atr",
+      "sha256": "cceb64d68033a277d2d5669458d49258295102dd3e20614a0ca7d63b67009404",
+      "bytes": 4958
+    },
+    {
+      "name": "nstdb/bw.hea",
+      "url": "https://physionet.org/files/nstdb/1.0.0/bw.hea",
+      "sha256": "e3ea3b09fb8d65877cf6ae4dec213b9693243c435333a150c14f6b551f7b7d61",
+      "bytes": 93
+    },
+    {
+      "name": "nstdb/bw.dat",
+      "url": "https://physionet.org/files/nstdb/1.0.0/bw.dat",
+      "sha256": "15f68280aba8b006f5497c14da44b558e68caaabc2afc5c4b710eea779b7512c",
+      "bytes": 1950000
+    },
+    {
+      "name": "nstdb/ma.hea",
+      "url": "https://physionet.org/files/nstdb/1.0.0/ma.hea",
+      "sha256": "c3751bb8d327b83158f3e4a81f821518a71d1ae8566189b098baa47fb89afaa7",
+      "bytes": 90
+    },
+    {
+      "name": "nstdb/ma.dat",
+      "url": "https://physionet.org/files/nstdb/1.0.0/ma.dat",
+      "sha256": "40bda613a3e65adb277df1b72f8a41d2c1c2e0131ea4ec1e03cf1e2cd68199c4",
+      "bytes": 1950000
+    },
+    {
+      "name": "nstdb/em.hea",
+      "url": "https://physionet.org/files/nstdb/1.0.0/em.hea",
+      "sha256": "0bdfa989de0dd06486159f2c36bd80abd684d951c3930daea2ee46572fd20d49",
+      "bytes": 92
+    },
+    {
+      "name": "nstdb/em.dat",
+      "url": "https://physionet.org/files/nstdb/1.0.0/em.dat",
+      "sha256": "4f9416a04b2bed98081ee3118c1282f9e35321bfd5da96ce48056a3fe147358d",
+      "bytes": 1950000
+    },
+    {
+      "name": "nstdb/118e24.hea",
+      "url": "https://physionet.org/files/nstdb/1.0.0/118e24.hea",
+      "sha256": "87773e0313f872a4e13ef3fe5a6ff314080fc843baa11d99f8218e5e413d1cee",
+      "bytes": 176
+    },
+    {
+      "name": "nstdb/118e24.dat",
+      "url": "https://physionet.org/files/nstdb/1.0.0/118e24.dat",
+      "sha256": "fe313df01e72c7134cc1caee92394d02966569ac4ef6f5cc571a4cd70d94d78c",
+      "bytes": 1950000
+    },
+    {
+      "name": "nstdb/118e24.atr",
+      "url": "https://physionet.org/files/nstdb/1.0.0/118e24.atr",
+      "sha256": "77afd5400648d128223d5029a49c442f5abd65ba997f732489cb8eed39d71551",
+      "bytes": 4622
+    },
+    {
+      "name": "nstdb/118e18.hea",
+      "url": "https://physionet.org/files/nstdb/1.0.0/118e18.hea",
+      "sha256": "8274159d47e8f4f57dccb0b2de015ff8927a9f6975563e3fb9703903fd5dea71",
+      "bytes": 175
+    },
+    {
+      "name": "nstdb/118e18.dat",
+      "url": "https://physionet.org/files/nstdb/1.0.0/118e18.dat",
+      "sha256": "d0e5b78460e1b2fbcd6ca7435fa64b102ce747d3fdc4685f6761f6cf79cac9d8",
+      "bytes": 1950000
+    },
+    {
+      "name": "nstdb/118e18.atr",
+      "url": "https://physionet.org/files/nstdb/1.0.0/118e18.atr",
+      "sha256": "77afd5400648d128223d5029a49c442f5abd65ba997f732489cb8eed39d71551",
+      "bytes": 4622
+    },
+    {
+      "name": "nstdb/118e12.hea",
+      "url": "https://physionet.org/files/nstdb/1.0.0/118e12.hea",
+      "sha256": "3d4bb4b96d47a7b3900bf2207eefbe9f1e294901dcbddbb470ae190fb7f1b0b4",
+      "bytes": 177
+    },
+    {
+      "name": "nstdb/118e12.dat",
+      "url": "https://physionet.org/files/nstdb/1.0.0/118e12.dat",
+      "sha256": "7d25e59e68400aa40b435caed153b32f0333f2445f2f21d7409c612c0dc3761c",
+      "bytes": 1950000
+    },
+    {
+      "name": "nstdb/118e12.atr",
+      "url": "https://physionet.org/files/nstdb/1.0.0/118e12.atr",
+      "sha256": "77afd5400648d128223d5029a49c442f5abd65ba997f732489cb8eed39d71551",
+      "bytes": 4622
+    },
+    {
+      "name": "nstdb/118e06.hea",
+      "url": "https://physionet.org/files/nstdb/1.0.0/118e06.hea",
+      "sha256": "97a7042b0c23d63adab1106f7d47882e915c7c1db6e7ee2519367e3e55cb3b6f",
+      "bytes": 175
+    },
+    {
+      "name": "nstdb/118e06.dat",
+      "url": "https://physionet.org/files/nstdb/1.0.0/118e06.dat",
+      "sha256": "ac6848a54bcdb05a3bf8266cca7970d97f8575334ec6e28bdd88b6d24e568ff1",
+      "bytes": 1950000
+    },
+    {
+      "name": "nstdb/118e06.atr",
+      "url": "https://physionet.org/files/nstdb/1.0.0/118e06.atr",
+      "sha256": "77afd5400648d128223d5029a49c442f5abd65ba997f732489cb8eed39d71551",
+      "bytes": 4622
+    },
+    {
+      "name": "nstdb/118e00.hea",
+      "url": "https://physionet.org/files/nstdb/1.0.0/118e00.hea",
+      "sha256": "9317736e3a91040d35a94e1ccb188ccea59f7f9dd2331b40df52fe9f19a79c45",
+      "bytes": 173
+    },
+    {
+      "name": "nstdb/118e00.dat",
+      "url": "https://physionet.org/files/nstdb/1.0.0/118e00.dat",
+      "sha256": "e4174f9def17dff5a3520e14425b70a66b51c596b568bec52c193471f30c64d3",
+      "bytes": 2600000
+    },
+    {
+      "name": "nstdb/118e00.atr",
+      "url": "https://physionet.org/files/nstdb/1.0.0/118e00.atr",
+      "sha256": "77afd5400648d128223d5029a49c442f5abd65ba997f732489cb8eed39d71551",
+      "bytes": 4622
+    },
+    {
+      "name": "nstdb/118e_6.hea",
+      "url": "https://physionet.org/files/nstdb/1.0.0/118e_6.hea",
+      "sha256": "f9c5fb86ecf3a8cd40d2b3f9f4b59d02afea3ea45eba3b448eed492aa1467ab4",
+      "bytes": 172
+    },
+    {
+      "name": "nstdb/118e_6.dat",
+      "url": "https://physionet.org/files/nstdb/1.0.0/118e_6.dat",
+      "sha256": "6cd17f65bf51bec446cefd3daf6bea9b285d280298fc3abae7c3661a34cb442e",
+      "bytes": 2600000
+    },
+    {
+      "name": "nstdb/118e_6.atr",
+      "url": "https://physionet.org/files/nstdb/1.0.0/118e_6.atr",
+      "sha256": "77afd5400648d128223d5029a49c442f5abd65ba997f732489cb8eed39d71551",
+      "bytes": 4622
+    },
+    {
+      "name": "nstdb/119e24.hea",
+      "url": "https://physionet.org/files/nstdb/1.0.0/119e24.hea",
+      "sha256": "a9be0c0f0daa1faf46364aaa8d8ffbe6d56ca7dd4572ef810409ceb98e5548fc",
+      "bytes": 175
+    },
+    {
+      "name": "nstdb/119e24.dat",
+      "url": "https://physionet.org/files/nstdb/1.0.0/119e24.dat",
+      "sha256": "affba7ddda1f1f86b2fb79449e8c79ff9b674a3b480b5ab12139c7c435941acb",
+      "bytes": 1950000
+    },
+    {
+      "name": "nstdb/119e24.atr",
+      "url": "https://physionet.org/files/nstdb/1.0.0/119e24.atr",
+      "sha256": "5fbac194420ce9b2dd0aaf9e9973e0949c5871a8492574d8a3f02000d19cf28e",
+      "bytes": 4812
+    },
+    {
+      "name": "nstdb/119e18.hea",
+      "url": "https://physionet.org/files/nstdb/1.0.0/119e18.hea",
+      "sha256": "50607b7b8f60487964832bc2b607d6203cd3e37487b07391be275adc0928b862",
+      "bytes": 175
+    },
+    {
+      "name": "nstdb/119e18.dat",
+      "url": "https://physionet.org/files/nstdb/1.0.0/119e18.dat",
+      "sha256": "0d879b564d94bfbf7f8f57e2fe3adb5e2d9f58210aa22c9e16b68b2e112d8129",
+      "bytes": 1950000
+    },
+    {
+      "name": "nstdb/119e18.atr",
+      "url": "https://physionet.org/files/nstdb/1.0.0/119e18.atr",
+      "sha256": "5fbac194420ce9b2dd0aaf9e9973e0949c5871a8492574d8a3f02000d19cf28e",
+      "bytes": 4812
+    },
+    {
+      "name": "nstdb/119e12.hea",
+      "url": "https://physionet.org/files/nstdb/1.0.0/119e12.hea",
+      "sha256": "6497aa15b9ee502cf832501a2272a09e74d71afecac322f8fc7ef8b43e9769a0",
+      "bytes": 174
+    },
+    {
+      "name": "nstdb/119e12.dat",
+      "url": "https://physionet.org/files/nstdb/1.0.0/119e12.dat",
+      "sha256": "d0aa322b0d5e8ea56d5245ce6660fd9effc6a170b1772c08493438a51c08465c",
+      "bytes": 1950000
+    },
+    {
+      "name": "nstdb/119e12.atr",
+      "url": "https://physionet.org/files/nstdb/1.0.0/119e12.atr",
+      "sha256": "5fbac194420ce9b2dd0aaf9e9973e0949c5871a8492574d8a3f02000d19cf28e",
+      "bytes": 4812
+    },
+    {
+      "name": "nstdb/119e06.hea",
+      "url": "https://physionet.org/files/nstdb/1.0.0/119e06.hea",
+      "sha256": "91536e9f794ea4a947e05bcea761fff8b4f444be2a11920f36f49d44eff5d30d",
+      "bytes": 175
+    },
+    {
+      "name": "nstdb/119e06.dat",
+      "url": "https://physionet.org/files/nstdb/1.0.0/119e06.dat",
+      "sha256": "08866e9afb2dc7e0dbcca61044b3da60d1361983f12a7155d77461a0639f0319",
+      "bytes": 1950000
+    },
+    {
+      "name": "nstdb/119e06.atr",
+      "url": "https://physionet.org/files/nstdb/1.0.0/119e06.atr",
+      "sha256": "5fbac194420ce9b2dd0aaf9e9973e0949c5871a8492574d8a3f02000d19cf28e",
+      "bytes": 4812
+    },
+    {
+      "name": "nstdb/119e00.hea",
+      "url": "https://physionet.org/files/nstdb/1.0.0/119e00.hea",
+      "sha256": "e2957931f2e0a356f3c1e7dae1bc24795a4a574f86535c0c16ccdc2e3323f98d",
+      "bytes": 170
+    },
+    {
+      "name": "nstdb/119e00.dat",
+      "url": "https://physionet.org/files/nstdb/1.0.0/119e00.dat",
+      "sha256": "776efbffe8a4f3ec2dc86d4cd0c82c2fc659c911412df4b1581d9dd09430d720",
+      "bytes": 2600000
+    },
+    {
+      "name": "nstdb/119e00.atr",
+      "url": "https://physionet.org/files/nstdb/1.0.0/119e00.atr",
+      "sha256": "5fbac194420ce9b2dd0aaf9e9973e0949c5871a8492574d8a3f02000d19cf28e",
+      "bytes": 4812
+    },
+    {
+      "name": "nstdb/119e_6.hea",
+      "url": "https://physionet.org/files/nstdb/1.0.0/119e_6.hea",
+      "sha256": "15e07dc4bbc56920d4584e5fb338f816e492774be6d4c71e82c6938c3aa331c2",
+      "bytes": 171
+    },
+    {
+      "name": "nstdb/119e_6.dat",
+      "url": "https://physionet.org/files/nstdb/1.0.0/119e_6.dat",
+      "sha256": "e01f43c58c57d15519707b60e5d5d59e115d85894c8418c9054758bb21dc399b",
+      "bytes": 2600000
+    },
+    {
+      "name": "nstdb/119e_6.atr",
+      "url": "https://physionet.org/files/nstdb/1.0.0/119e_6.atr",
+      "sha256": "5fbac194420ce9b2dd0aaf9e9973e0949c5871a8492574d8a3f02000d19cf28e",
+      "bytes": 4812
+    }
+  ],
+  "license": "Open Data Commons Attribution License v1.0",
+  "sources": [
+    "https://physionet.org/content/mitdb/1.0.0/",
+    "https://physionet.org/content/nstdb/1.0.0/"
+  ]
+}

@@ -1,0 +1,182 @@
+{
+  "surum": "2026-09-07-v2",
+  "tohum": 20260907,
+  "groups": {
+    "egitim": [
+      "100",
+      "101",
+      "103",
+      "105",
+      "106",
+      "108",
+      "109",
+      "111",
+      "112",
+      "113",
+      "115",
+      "116"
+    ],
+    "dogrulama": [
+      "117",
+      "121",
+      "122"
+    ],
+    "test": [
+      "123",
+      "124",
+      "200"
+    ]
+  },
+  "egitim_n": 2232,
+  "dogrulama_n": 558,
+  "test_n": 558,
+  "kaynak": "MIT-BIH özgün morfoloji + kontrollü NSTDB gürültüsü; yarı sentetik değerlendirme",
+  "fs_secenekleri": [
+    125,
+    250,
+    360,
+    500
+  ],
+  "sinir": "360 Hz kaynaklardan 125/250/360/500 Hz'e örneklenen referanssız kesitler; klinik doğrulama değildir.",
+  "dogrulama_adaylari": [
+    {
+      "n": 558,
+      "ortalama_pismanlik_db": 4.201231071103214,
+      "p95_pismanlik_db": 26.519365573993056,
+      "pratik_isabet": 0.5842293906810035,
+      "hamdan_kotulesme_orani": 0.14695340501792115,
+      "temizde_filtresiz_orani": 0.7777777777777778,
+      "secimler": {
+        "notch_wavelet": 53,
+        "bant_gecirgen": 148,
+        "filtresiz": 357
+      },
+      "depth": 8,
+      "leaf": 5
+    },
+    {
+      "n": 558,
+      "ortalama_pismanlik_db": 3.556835596999989,
+      "p95_pismanlik_db": 22.962362168604567,
+      "pratik_isabet": 0.6326164874551972,
+      "hamdan_kotulesme_orani": 0.12724014336917563,
+      "temizde_filtresiz_orani": 0.8333333333333334,
+      "secimler": {
+        "notch_wavelet": 55,
+        "medyan_taban_cizgisi": 2,
+        "bant_gecirgen": 154,
+        "filtresiz": 347
+      },
+      "depth": 12,
+      "leaf": 5
+    },
+    {
+      "n": 558,
+      "ortalama_pismanlik_db": 3.579963698728193,
+      "p95_pismanlik_db": 21.838343042578128,
+      "pratik_isabet": 0.6254480286738351,
+      "hamdan_kotulesme_orani": 0.12365591397849462,
+      "temizde_filtresiz_orani": 0.8333333333333334,
+      "secimler": {
+        "notch_wavelet": 55,
+        "medyan_taban_cizgisi": 2,
+        "bant_gecirgen": 146,
+        "filtresiz": 355
+      },
+      "depth": 12,
+      "leaf": 10
+    },
+    {
+      "n": 558,
+      "ortalama_pismanlik_db": 4.018775799197978,
+      "p95_pismanlik_db": 26.519365573993056,
+      "pratik_isabet": 0.6164874551971327,
+      "hamdan_kotulesme_orani": 0.14874551971326164,
+      "temizde_filtresiz_orani": 0.7777777777777778,
+      "secimler": {
+        "notch_wavelet": 54,
+        "medyan_taban_cizgisi": 6,
+        "bant_gecirgen": 164,
+        "filtresiz": 334
+      },
+      "depth": 16,
+      "leaf": 5
+    }
+  ],
+  "secilen": {
+    "n": 558,
+    "ortalama_pismanlik_db": 3.556835596999989,
+    "p95_pismanlik_db": 22.962362168604567,
+    "pratik_isabet": 0.6326164874551972,
+    "hamdan_kotulesme_orani": 0.12724014336917563,
+    "temizde_filtresiz_orani": 0.8333333333333334,
+    "secimler": {
+      "notch_wavelet": 55,
+      "medyan_taban_cizgisi": 2,
+      "bant_gecirgen": 154,
+      "filtresiz": 347
+    },
+    "depth": 12,
+    "leaf": 5
+  },
+  "test": {
+    "n": 558,
+    "ortalama_pismanlik_db": 1.8130047383830015,
+    "p95_pismanlik_db": 9.765538742932824,
+    "pratik_isabet": 0.6469534050179212,
+    "hamdan_kotulesme_orani": 0.014336917562724014,
+    "temizde_filtresiz_orani": 1.0,
+    "secimler": {
+      "notch_wavelet": 47,
+      "bant_gecirgen": 63,
+      "filtresiz": 448
+    }
+  },
+  "onceki_test": {
+    "n": 558,
+    "ortalama_pismanlik_db": 9.639461795192137,
+    "p95_pismanlik_db": 30.375272619722637,
+    "pratik_isabet": 0.23835125448028674,
+    "hamdan_kotulesme_orani": 0.5860215053763441,
+    "temizde_filtresiz_orani": 0.0,
+    "secimler": {
+      "medyan_taban_cizgisi": 491,
+      "bant_gecirgen": 67
+    }
+  },
+  "sabit_test": {
+    "filtresiz": {
+      "n": 558,
+      "ortalama_pismanlik_db": 3.75781362721107,
+      "p95_pismanlik_db": 16.95274000638493,
+      "pratik_isabet": 0.546594982078853,
+      "hamdan_kotulesme_orani": 0.0,
+      "temizde_filtresiz_orani": 1.0,
+      "secimler": {
+        "filtresiz": 558
+      }
+    },
+    "medyan_taban_cizgisi": {
+      "n": 558,
+      "ortalama_pismanlik_db": 9.785026237617142,
+      "p95_pismanlik_db": 30.375272619722637,
+      "pratik_isabet": 0.23118279569892472,
+      "hamdan_kotulesme_orani": 0.5913978494623656,
+      "temizde_filtresiz_orani": 0.0,
+      "secimler": {
+        "medyan_taban_cizgisi": 558
+      }
+    },
+    "bant_gecirgen": {
+      "n": 558,
+      "ortalama_pismanlik_db": 9.83821365571878,
+      "p95_pismanlik_db": 31.89358220022286,
+      "pratik_isabet": 0.15591397849462366,
+      "hamdan_kotulesme_orani": 0.5806451612903226,
+      "temizde_filtresiz_orani": 0.0,
+      "secimler": {
+        "bant_gecirgen": 558
+      }
+    }
+  }
+}

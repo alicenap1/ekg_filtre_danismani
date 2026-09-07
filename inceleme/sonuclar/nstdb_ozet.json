@@ -1,0 +1,250 @@
+{
+  "protocol": {
+    "source_records": [
+      "118",
+      "119"
+    ],
+    "lead": "MLII",
+    "fs": 360,
+    "seconds_per_window": 10,
+    "window_starts_s": [
+      305,
+      335,
+      365,
+      395,
+      545,
+      575,
+      605,
+      635,
+      785,
+      815,
+      845,
+      875,
+      1025,
+      1055,
+      1085,
+      1115,
+      1265,
+      1295,
+      1325,
+      1355,
+      1505,
+      1535,
+      1565,
+      1595
+    ],
+    "reference": "Original MIT-BIH signal, no prefilter or amplitude scaling",
+    "snr_label": "Official NSTDB level, not measured local-window SNR",
+    "quality": "Project SNR - 20 * relative R amplitude error",
+    "qrs": "Project detector vs MIT-BIH beat annotations, +/-150ms, 0.5s edge exclusion",
+    "limitations": "Two source records; correlated repeated noise levels; electrode-motion stress only; exploratory external test, not clinical validation"
+  },
+  "model_sha256": "aa3d193dd1c7349a4ca2bd975e1ab5ce88e6e931510952fa3fa03b94f716a4cb",
+  "runtime": {
+    "python": "3.14.7",
+    "numpy": "2.5.1",
+    "wfdb": "4.3.1"
+  },
+  "all": {
+    "windows": 288,
+    "mean_regret_db": 0.7522805448489613,
+    "median_regret_db": 0.050459436253582624,
+    "p95_regret_db": 3.6627678036760183,
+    "practical_accuracy": 0.6631944444444444,
+    "regret_over_1db_rate": 0.2152777777777778,
+    "mean_gain_over_raw_db": 4.544463218876119,
+    "worse_than_raw_rate": 0.13194444444444445,
+    "selected_counts": {
+      "medyan_taban_cizgisi": 288
+    },
+    "fixed_baselines": {
+      "filtresiz": 5.296743763725081,
+      "bant_gecirgen": 2.3007470730962636,
+      "bant_gecirgen_notch": 2.3028345761616897,
+      "medyan_taban_cizgisi": 0.7522805448489613,
+      "medyan_notch": 0.7539121841246581
+    },
+    "qrs_ham_f1": 0.7786793508673755,
+    "qrs_filtreli_f1": 0.7785854067654459
+  },
+  "by_snr": {
+    "24": {
+      "windows": 48,
+      "mean_regret_db": 1.571120126053953,
+      "median_regret_db": 0.5511608262822194,
+      "p95_regret_db": 5.062294517390803,
+      "practical_accuracy": 0.4375,
+      "regret_over_1db_rate": 0.4375,
+      "mean_gain_over_raw_db": -0.6069274418976033,
+      "worse_than_raw_rate": 0.4791666666666667,
+      "selected_counts": {
+        "medyan_taban_cizgisi": 48
+      },
+      "fixed_baselines": {
+        "filtresiz": 0.9641926841563496,
+        "bant_gecirgen": 1.9966942653976796,
+        "bant_gecirgen_notch": 2.002441337664382,
+        "medyan_taban_cizgisi": 1.571120126053953,
+        "medyan_notch": 1.5786828644294915
+      },
+      "qrs_ham_f1": 0.9990224828934506,
+      "qrs_filtreli_f1": 1.0
+    },
+    "18": {
+      "windows": 48,
+      "mean_regret_db": 0.3472606114389345,
+      "median_regret_db": 0.028709440622141313,
+      "p95_regret_db": 1.6197212576346092,
+      "practical_accuracy": 0.7916666666666666,
+      "regret_over_1db_rate": 0.10416666666666667,
+      "mean_gain_over_raw_db": 2.139810554126701,
+      "worse_than_raw_rate": 0.125,
+      "selected_counts": {
+        "medyan_taban_cizgisi": 48
+      },
+      "fixed_baselines": {
+        "filtresiz": 2.4870711655656357,
+        "bant_gecirgen": 1.1265673137580046,
+        "bant_gecirgen_notch": 1.1317020043242372,
+        "medyan_taban_cizgisi": 0.3472606114389345,
+        "medyan_notch": 0.3510739111223387
+      },
+      "qrs_ham_f1": 0.9990224828934506,
+      "qrs_filtreli_f1": 0.9990224828934506
+    },
+    "12": {
+      "windows": 48,
+      "mean_regret_db": 0.23033558348417912,
+      "median_regret_db": 0.00994789751485281,
+      "p95_regret_db": 0.8494523086211939,
+      "practical_accuracy": 0.7916666666666666,
+      "regret_over_1db_rate": 0.020833333333333332,
+      "mean_gain_over_raw_db": 3.996073314709195,
+      "worse_than_raw_rate": 0.0,
+      "selected_counts": {
+        "medyan_taban_cizgisi": 48
+      },
+      "fixed_baselines": {
+        "filtresiz": 4.226408898193375,
+        "bant_gecirgen": 1.3816444851324752,
+        "bant_gecirgen_notch": 1.3852241695983685,
+        "medyan_taban_cizgisi": 0.23033558348417912,
+        "medyan_notch": 0.23313701862053302
+      },
+      "qrs_ham_f1": 0.9076376554174067,
+      "qrs_filtreli_f1": 0.9020300088261254
+    },
+    "6": {
+      "windows": 48,
+      "mean_regret_db": 0.3513587511203098,
+      "median_regret_db": 0.016108327524277044,
+      "p95_regret_db": 1.6270637886858847,
+      "practical_accuracy": 0.7291666666666666,
+      "regret_over_1db_rate": 0.14583333333333334,
+      "mean_gain_over_raw_db": 5.735607431698916,
+      "worse_than_raw_rate": 0.041666666666666664,
+      "selected_counts": {
+        "medyan_taban_cizgisi": 48
+      },
+      "fixed_baselines": {
+        "filtresiz": 6.086966182819225,
+        "bant_gecirgen": 2.0490205634162613,
+        "bant_gecirgen_notch": 2.052333428793483,
+        "medyan_taban_cizgisi": 0.3513587511203098,
+        "medyan_notch": 0.3528626578069805
+      },
+      "qrs_ham_f1": 0.7663839629915189,
+      "qrs_filtreli_f1": 0.7685185185185185
+    },
+    "0": {
+      "windows": 48,
+      "mean_regret_db": 0.5555557658423305,
+      "median_regret_db": 0.017177234522393725,
+      "p95_regret_db": 2.4626067853030125,
+      "practical_accuracy": 0.6875,
+      "regret_over_1db_rate": 0.20833333333333334,
+      "mean_gain_over_raw_db": 6.734541517016563,
+      "worse_than_raw_rate": 0.041666666666666664,
+      "selected_counts": {
+        "medyan_taban_cizgisi": 48
+      },
+      "fixed_baselines": {
+        "filtresiz": 7.290097282858894,
+        "bant_gecirgen": 3.0369412476167112,
+        "bant_gecirgen_notch": 3.036741596302955,
+        "medyan_taban_cizgisi": 0.5555557658423305,
+        "medyan_notch": 0.5583499962837387
+      },
+      "qrs_ham_f1": 0.6433770014556041,
+      "qrs_filtreli_f1": 0.6384222059897735
+    },
+    "-6": {
+      "windows": 48,
+      "mean_regret_db": 1.4580524311540615,
+      "median_regret_db": 0.32764651265815026,
+      "p95_regret_db": 6.438911839907171,
+      "practical_accuracy": 0.5416666666666666,
+      "regret_over_1db_rate": 0.375,
+      "mean_gain_over_raw_db": 9.267673937602945,
+      "worse_than_raw_rate": 0.10416666666666667,
+      "selected_counts": {
+        "medyan_taban_cizgisi": 48
+      },
+      "fixed_baselines": {
+        "filtresiz": 10.725726368757007,
+        "bant_gecirgen": 4.213614563256449,
+        "bant_gecirgen_notch": 4.208564920286714,
+        "medyan_taban_cizgisi": 1.4580524311540615,
+        "medyan_notch": 1.4493666564848662
+      },
+      "qrs_ham_f1": 0.47662835249042146,
+      "qrs_filtreli_f1": 0.4828113063407181
+    }
+  },
+  "by_record": {
+    "118": {
+      "windows": 144,
+      "mean_regret_db": 0.6949528791552017,
+      "median_regret_db": 0.029902637219153094,
+      "p95_regret_db": 3.553527338917261,
+      "practical_accuracy": 0.6805555555555556,
+      "regret_over_1db_rate": 0.2222222222222222,
+      "mean_gain_over_raw_db": 5.653810307526756,
+      "worse_than_raw_rate": 0.08333333333333333,
+      "selected_counts": {
+        "medyan_taban_cizgisi": 144
+      },
+      "fixed_baselines": {
+        "filtresiz": 6.348763186681958,
+        "bant_gecirgen": 2.178284216184873,
+        "bant_gecirgen_notch": 2.181073600487232,
+        "medyan_taban_cizgisi": 0.6949528791552017,
+        "medyan_notch": 0.6991150411361963
+      },
+      "qrs_ham_f1": 0.788762830902215,
+      "qrs_filtreli_f1": 0.7904967602591793
+    },
+    "119": {
+      "windows": 144,
+      "mean_regret_db": 0.8096082105427211,
+      "median_regret_db": 0.17629721773100493,
+      "p95_regret_db": 3.9273371558274612,
+      "practical_accuracy": 0.6458333333333334,
+      "regret_over_1db_rate": 0.20833333333333334,
+      "mean_gain_over_raw_db": 3.4351161302254827,
+      "worse_than_raw_rate": 0.18055555555555555,
+      "selected_counts": {
+        "medyan_taban_cizgisi": 144
+      },
+      "fixed_baselines": {
+        "filtresiz": 4.2447243407682045,
+        "bant_gecirgen": 2.4232099300076544,
+        "bant_gecirgen_notch": 2.4245955518361475,
+        "medyan_taban_cizgisi": 0.8096082105427211,
+        "medyan_notch": 0.8087093271131199
+      },
+      "qrs_ham_f1": 0.7678467788740568,
+      "qrs_filtreli_f1": 0.7657971014492754
+    }
+  }
+}

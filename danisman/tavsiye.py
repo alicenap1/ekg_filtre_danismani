@@ -1,15 +1,12 @@
-"""Danisman: gurultulu bir EKG kaydina bakip yontem oneren ust duzey arayuz.
+"""Girdiyi doğrular, deneysel filtre skorlarını ve otomatik uygulama durumunu verir.
 
-Akis:
-    1. Kayittan kor oznitelikler cikarilir (ortamin gurultu parmak izi).
-    2. Ortam siniflandirici, kaydin hangi gercek hayat ortamina benzedigini soyler.
-    3. Yontem secici agac ilgili yapraga iner; yapraktaki beklenen kalite
-       tablosundan cihazda uygulanabilir en iyi yontem secilir.
-    4. Karar yolu ve alternatiflerle birlikte gerekce uretilir, istenirse filtre
-       uygulanip temizlenmis sinyal dondurulur.
+Referanssız kapsamda kazanç ormanı, diğer kayıtlarda sentetik karar ağacı
+aday üretir. Bağımsız değerlendirme ve kapsam kontrolü geçilmediyse
+filtrele() ham sinyali korur; aday skorları karşılaştırma için sunulur.
 """
 
 from dataclasses import dataclass, field
+from pathlib import Path
 
 import numpy as np
 
@@ -19,6 +16,7 @@ from .model.kalibrasyon import kalibrasyonlu_tahmin, yaprak_siralamasi
 from .model.kural_tabanli import kural_tabanli_tavsiye
 from .ozellikler import OZELLIK_ACIKLAMALARI, ozellik_vektoru, ozellikleri_cikar
 from .sinyal.kayit import Kayit
+from .dogrulama import kaydi_dogrula
 
 
 @dataclass(frozen=True)
@@ -31,6 +29,10 @@ class Tavsiye:
     alternatifler: tuple
     karar_yolu: tuple
     ozellikler: dict = field(default_factory=dict)
+    skor_turu: str = "beklenen_kalite"
+    model_kaynagi: str = "karar_agaci"
+    deneysel_yontem_adi: str | None = None
+    otomatik_secim_dogrulandi: bool = False
 
     def ozet(self):
         satirlar = [
@@ -38,12 +40,13 @@ class Tavsiye:
         ]
         if self.ortam_tahmini:
             satirlar.append(
-                f"Tahmini ortam   : {self.ortam_tahmini}  (guven: {self.ortam_guveni:.0%})"
+                f"Ortam benzerliği: {self.ortam_tahmini} (sentetik sınıf, doğrulanmış ölçüm yeri değil)"
             )
         satirlar.append("Gerekce:")
         satirlar.extend(f"  - {madde}" for madde in self.gerekce)
         if self.alternatifler:
-            satirlar.append("Alternatifler (beklenen kalite, dB):")
+            ad = "ham sinyale göre beklenen kazanç" if self.skor_turu == "beklenen_kazanc" else "beklenen kalite"
+            satirlar.append(f"Deneysel alternatifler ({ad}, dB):")
             satirlar.extend(
                 f"  {sira}. {ad:26s} {skor:6.2f}"
                 for sira, (ad, skor) in enumerate(self.alternatifler, start=1)
@@ -51,35 +54,49 @@ class Tavsiye:
         return "\n".join(satirlar)
 
 
-def kayit_olustur(sinyal, fs, referans=None):
+def kayit_olustur(sinyal, fs, referans=None, referans_turu=None):
     """Disaridan gelen olcumu Kayit yapisina sarar (temiz sinyal bilinmez)."""
     return Kayit(
         sinyal=np.asarray(sinyal, dtype=float),
         fs=float(fs),
         referans=None if referans is None else np.asarray(referans, dtype=float),
+        ek_bilgi={"referans_turu": referans_turu},
     )
 
 
 class FiltreDanismani:
     """Egitilmis modelleri kullanarak yontem oneren danisman."""
 
-    def __init__(self, agac, kalibrasyon, ortam_agaci=None):
+    def __init__(self, agac, kalibrasyon, ortam_agaci=None, kazanc_modeli=None, ustveri=None):
         self.agac = agac
         self.kalibrasyon = kalibrasyon
         self.ortam_agaci = ortam_agaci
+        self.kazanc_modeli = kazanc_modeli
+        self.ustveri = ustveri or {}
 
     @classmethod
-    def yukle(cls, model_yolu, ortam_model_yolu=None):
-        agac, kalibrasyon, _ = model_yukle(model_yolu)
+    def yukle(cls, model_yolu, ortam_model_yolu=None, kazanc_model_yolu=None):
+        agac, kalibrasyon, ustveri = model_yukle(model_yolu)
         ortam_agaci = None
         if ortam_model_yolu is not None:
             ortam_agaci, _, _ = model_yukle(ortam_model_yolu)
-        return cls(agac, kalibrasyon, ortam_agaci)
+        kazanc_modeli = None
+        if kazanc_model_yolu is None:
+            komsu = Path(model_yolu).parent / "kazanc_modeli.json"
+            if komsu.exists():
+                kazanc_model_yolu = komsu
+        if kazanc_model_yolu is not None:
+            from .model.kazanc import KazancModeli
+            kazanc_modeli = KazancModeli.yukle(kazanc_model_yolu)
+        return cls(agac, kalibrasyon, ortam_agaci, kazanc_modeli, ustveri)
 
     # --- Ana arayuz --------------------------------------------------------
     def tavsiye_et(self, kayit):
+        kaydi_dogrula(kayit)
         ozellikler = ozellikleri_cikar(kayit)
         x = ozellik_vektoru(ozellikler)
+        if not np.all(np.isfinite(x)):
+            raise ValueError("Sinyalden geçerli öznitelikler çıkarılamadı. Kanalı ve sinyal kalitesini kontrol edin.")
         uygun_adlar = tuple(yontem.ad for yontem in uygun_yontemler(kayit))
 
         yontem_adi = kalibrasyonlu_tahmin(self.agac, self.kalibrasyon, x, uygun_adlar)
@@ -88,22 +105,59 @@ class FiltreDanismani:
         )
         karar_yolu, _ = self.agac.karar_yolu(x)
         ortam_tahmini, ortam_guveni = self.ortami_tahmin_et(x)
+        skor_turu, model_kaynagi = "beklenen_kalite", "karar_agaci"
+        gerekce = self._gerekce_uret(ozellikler, karar_yolu, yontem_adi, uygun_adlar, kayit)
+        otomatik_dogrulandi = False
+        if (self.kazanc_modeli is not None and not kayit.referans_var
+                and any(np.isclose(kayit.fs, fs) for fs in self.kazanc_modeli.veri["ustveri"].get("fs_secenekleri", [360]))):
+            yontem_adi, siralama = self.kazanc_modeli.tahmin(x, uygun_adlar)
+            alternatifler = tuple(siralama[:5])
+            karar_yolu = []
+            skor_turu, model_kaynagi = "beklenen_kazanc", "kazanc_ormani"
+            from .model.kazanc import dagitim_degerlendir
+            otomatik_dogrulandi = (dagitim_degerlendir(self.kazanc_modeli.veri["ustveri"])["onaylandi"]
+                                    and np.isclose(len(kayit.sinyal) / kayit.fs, 10))
+            gerekce = (
+                "Her aday için ham sinyale göre beklenen bileşik kalite kazancı karşılaştırıldı.",
+                "0,5 dB içinde benzer sonuç beklenen seçeneklerden hesap maliyeti düşük olan seçildi.",
+                "Beklenen kazanç, bu kayıtta ölçülmüş SNR artışı değildir.",
+                "Referans kanal yok; adaptif yöntemler karşılaştırmaya alınmadı.",
+            )
+
+        deneysel_yontem = yontem_adi
+        if not otomatik_dogrulandi:
+            yontem_adi = "filtresiz"
+            # Aday skorları karşılaştırma için kalır; modelin başarısız testini
+            # yüksek bir noktasal tahminle örtüp sinyale filtre uygulamayın.
+            gerekce = (
+                "Otomatik filtre seçimi bu kapsamda doğrulamayı geçmedi; ham sinyal korundu.",
+                f"Deneysel modelin adayı: {deneysel_yontem}. Bu öneri otomatik uygulanmadı.",
+                "Filtreleri elle seçerek aynı pencerenin dalga biçimi ve spektrumuyla karşılaştırabilirsiniz.",
+                "Aday skorları eğitimden tahmindir; bu kayıtta ölçülmüş kalite kazancı değildir.",
+            )
+            karar_yolu = []
 
         return Tavsiye(
             yontem_adi=yontem_adi,
             yontem_aciklamasi=YONTEM_SOZLUGU[yontem_adi].aciklama,
             ortam_tahmini=ortam_tahmini,
             ortam_guveni=ortam_guveni,
-            gerekce=self._gerekce_uret(ozellikler, karar_yolu, yontem_adi, uygun_adlar, kayit),
+            gerekce=gerekce,
             alternatifler=alternatifler,
             karar_yolu=tuple(karar_yolu),
             ozellikler=ozellikler,
+            skor_turu=skor_turu,
+            model_kaynagi=model_kaynagi,
+            deneysel_yontem_adi=deneysel_yontem,
+            otomatik_secim_dogrulandi=otomatik_dogrulandi,
         )
 
     def filtrele(self, kayit):
         """Onerilen yontemi uygular; (temizlenmis sinyal, tavsiye) dondurur."""
         tavsiye = self.tavsiye_et(kayit)
         cikti = yontem_getir(tavsiye.yontem_adi).uygula(kayit)
+        if not np.all(np.isfinite(cikti)):
+            raise ValueError("Filtre sayısal olarak kararlı bir sonuç üretemedi. Farklı bir yöntem seçin.")
         return cikti, tavsiye
 
     # --- Yardimcilar -------------------------------------------------------

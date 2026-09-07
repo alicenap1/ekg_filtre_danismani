@@ -1,0 +1,98 @@
+[
+  {
+    "case": "normal",
+    "status": 200,
+    "detail": null,
+    "selected": "medyan_taban_cizgisi",
+    "environment": "holter_ayaktan",
+    "environment_confidence": 1.0,
+    "response_keys": [
+      "durum",
+      "tavsiye",
+      "grafik_verisi"
+    ]
+  },
+  {
+    "case": "header",
+    "status": 500,
+    "detail": "Sinyal işlenirken bir hata oluştu: could not convert string to float: 'ecg'",
+    "selected": null,
+    "environment": null,
+    "environment_confidence": null,
+    "response_keys": [
+      "detail"
+    ]
+  },
+  {
+    "case": "time_first",
+    "status": 200,
+    "detail": null,
+    "selected": "medyan_taban_cizgisi",
+    "environment": "holter_ayaktan",
+    "environment_confidence": 1.0,
+    "response_keys": [
+      "durum",
+      "tavsiye",
+      "grafik_verisi"
+    ]
+  },
+  {
+    "case": "zero_fs",
+    "status": 500,
+    "detail": "Sinyal işlenirken bir hata oluştu: Sampling frequency fs=0.0 must be positive!",
+    "selected": null,
+    "environment": null,
+    "environment_confidence": null,
+    "response_keys": [
+      "detail"
+    ]
+  },
+  {
+    "case": "flatline",
+    "status": 200,
+    "detail": null,
+    "selected": "medyan_taban_cizgisi",
+    "environment": "holter_ayaktan",
+    "environment_confidence": 1.0,
+    "response_keys": [
+      "durum",
+      "tavsiye",
+      "grafik_verisi"
+    ]
+  },
+  {
+    "case": "one_sample",
+    "status": 500,
+    "detail": "Sinyal işlenirken bir hata oluştu: index 1 is out of bounds for axis 0 with size 1",
+    "selected": null,
+    "environment": null,
+    "environment_confidence": null,
+    "response_keys": [
+      "detail"
+    ]
+  },
+  {
+    "case": "missing_reference",
+    "status": 200,
+    "detail": null,
+    "selected": "medyan_taban_cizgisi",
+    "environment": "holter_ayaktan",
+    "environment_confidence": 1.0,
+    "response_keys": [
+      "durum",
+      "tavsiye",
+      "grafik_verisi"
+    ]
+  },
+  {
+    "case": "nan",
+    "status": 500,
+    "detail": "Internal Server Error",
+    "selected": null,
+    "environment": null,
+    "environment_confidence": null,
+    "response_keys": [
+      "detail"
+    ]
+  }
+]

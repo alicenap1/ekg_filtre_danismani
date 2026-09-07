@@ -1,0 +1,6 @@
+{
+  "case": "Uniform PSD with excluded mains bins",
+  "actual": 73.75,
+  "expected_bin_sum": 69.5,
+  "relative_error": 0.06115107913669071
+}

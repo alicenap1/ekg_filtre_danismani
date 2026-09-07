@@ -1,0 +1,11 @@
+{
+  "/": 200,
+  "/static/app.js": 200,
+  "/static/app.css": 200,
+  "/api/durum": 200,
+  "model_id": "b2f7c33edb70",
+  "onizleme": 200,
+  "otomatik_ham_korunumu": true,
+  "elle_filtreleme": true,
+  "pencere_ornekleri": 2500
+}

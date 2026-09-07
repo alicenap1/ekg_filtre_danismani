@@ -8,3 +8,8 @@ matplotlib>=3.7
 # scipy.datasets.electrocardiogram (gercek EKG dogrulamasi) pooch ile veri ceker;
 # betikler/gercek_ekg_dogrula.py ve tavsiye_et.py --gercek-ekg icin gereklidir.
 pooch>=1.7
+
+# Yerel web uygulaması
+fastapi>=0.115,<1
+uvicorn>=0.30,<1
+python-multipart>=0.0.18

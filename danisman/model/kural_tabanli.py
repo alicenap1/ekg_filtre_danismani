@@ -53,8 +53,8 @@ def _kurallar(ozellikler):
         (
             taban_baskin,
             "medyan_taban_cizgisi",
-            "Taban cizgisi kaymasi baskin: medyan filtre ST segmentini bozmadan "
-            "kaymayi giderir.",
+            "Taban cizgisi kaymasi baskin: medyan filtre adaydir; morfolojinin "
+            "korundugu ayrica kontrol edilmelidir.",
         ),
         (
             yuksek_frekans_baskin,
