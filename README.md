@@ -2,29 +2,146 @@
 
 Yerel çalışan bir EKG inceleme ve filtre karşılaştırma uygulaması. CSV/TXT dosyasındaki kanalları seçer, seçili 10 saniyelik pencerede gerçek filtre çıktısını üretir, ham/filtreli dalga biçimini ve güç spektrumunu gösterir.
 
-**7 Eylül 2026 durumu:** model yeniden eğitildi; ayrılmış testte ham sinyali koruyan temel stratejiyi geçemedi. Otomatik mod bu nedenle sinyali değiştirmez. Deneysel model skorları görülebilir; kullanıcı bir filtre seçtiğinde o filtre gerçekten uygulanır. Referanslı veya eğitim kapsamı dışındaki kayıtlar için de otomatik filtreleme doğrulanmış değildir. Bu davranış bir filtreleme başarısı veya klinik güvenlik garantisi değildir.
+## İlk kez çalıştıracaklar için
 
-## Çalıştırma
+Bu depoyu bilgisayarınıza indirip Python sunucusunu başlattıktan sonra uygulamayı tarayıcınızda kullanabilirsiniz. **GitHub depo sayfası uygulamanın çalışan sitesi değildir.** Aşağıdaki `127.0.0.1` adresi, uygulamayı başlattığınız bilgisayarı gösterir.
 
-Python 3.10 veya üstü ile, proje klasöründe:
+Hazır modeller depoda bulunur. İlk kullanım için yeniden eğitim, PhysioNet veri indirme, Node.js veya GitHub hesabı gerekmez. İlk kurulumda paketleri indirmek için internet gerekir; kurulumdan sonra örnek EKG ve yerel dosya analizi çevrimdışı çalışır.
 
-```bash
-python -m venv .venv
-source .venv/bin/activate
-python -m pip install -r requirements.txt
-python -m uvicorn api:app --host 127.0.0.1 --port 8000
+### 1. Gerekli programları hazırlayın
+
+- **Python 3.10 veya üstü:** [Python indirme sayfası](https://www.python.org/downloads/).
+- **Git (isteğe bağlı):** [Git indirme sayfası](https://git-scm.com/downloads/). Git kurmak istemiyorsanız aşağıdaki ZIP yöntemini kullanabilirsiniz.
+- Bir web tarayıcısı ve terminal. Windows'ta **PowerShell**, Linux/macOS'ta **Terminal** açın.
+
+Python'un kurulu olduğunu kontrol edin:
+
+**Windows / PowerShell:**
+
+```powershell
+python --version
 ```
 
-Tarayıcıda [yerel uygulamayı açın](http://127.0.0.1:8000). Başka bir port seçilebilir; arayüz API adresini aynı origin üzerinden kullanır. Çalışma sırasında internet bağlantısı gerekmez. Sunucuyu durdurmak için terminalde Ctrl+C kullanın.
+**Linux / macOS:**
 
-Kurulumdan sonraki açılışlarda `./baslat.sh` yeterlidir. `index.html` dosyasını doğrudan açmak analiz hizmetini başlatmaz; bu durumda sayfa çalışan uygulamanın bağlantısını gösterir.
+```bash
+python3 --version
+```
 
-1. Kendi dosyanızı seçin veya **Örnek EKG ile dene** düğmesine basın.
-2. Önizlemeden EKG ve varsa zaman sütununu doğrulayın. Zaman saniye cinsinden olmalı; örnekleme hızı ile tutarlılığı denetlenir.
-3. EKG birimini, varsa eşzamanlı gürültü sensörü sütununu ve sensör türünü seçin. İkinci EKG derivasyonu gürültü referansı değildir.
-4. Kaydın başından itibaren analiz başlangıcını seçin. En fazla 10 saniye, kayıt sonunda en az 4 saniye işlenir.
-5. **Yöntem karşılaştırması** listesinden filtre seçerek ham sinyalle karşılaştırın. 2/5/10 saniyelik görünüm ve kaydırma yalnızca grafiği etkiler.
-6. CSV, işlenen pencerenin bütün örneklerini indirir; grafik için yapılan seyreltme dosyaya uygulanmaz. Dosyada zaman sütunu varsa zaman değerleri korunur. JSON, yöntem, model kimliği, sütun, birim ve pencere bilgilerini içerir.
+Çıktıda `Python 3.10` veya daha yeni bir sürüm görünmeli. Windows'ta `python` bulunamıyorsa Python kurulumunu kontrol edip terminali yeniden açın. `py --version` çalışıyorsa Windows adımlarındaki ilk `python -m venv .venv` komutunu `py -m venv .venv` olarak kullanabilirsiniz.
+
+### 2. Projeyi bilgisayarınıza indirin
+
+**Git ile:** Terminalde projeyi saklamak istediğiniz klasöre geçip bu iki komutu sırayla çalıştırın:
+
+```bash
+git clone https://github.com/alicenap1/ekg_filtre_danismani.git
+cd ekg_filtre_danismani
+```
+
+**Git kullanmadan ZIP ile:**
+
+1. [Depo sayfasını](https://github.com/alicenap1/ekg_filtre_danismani) açın.
+2. **Code → Download ZIP** seçeneğine tıklayın.
+3. ZIP dosyasını bir klasöre çıkarın. Uygulamayı ZIP'in içinden açmayın.
+4. Çıkarılan `ekg_filtre_danismani-main` klasöründe terminal açın. Windows'ta klasöre girip adres çubuğuna `powershell` yazarak Enter'a basabilirsiniz.
+
+**Bundan sonraki bütün komutlar `api.py`, `README.md` ve `requirements.txt` dosyalarının bulunduğu proje klasöründe çalıştırılmalı.** Git ile indirdiyseniz klasör adı `ekg_filtre_danismani`, ZIP ile indirdiyseniz genellikle `ekg_filtre_danismani-main` olur.
+
+### 3. Python ortamını oluşturun ve paketleri kurun
+
+İşletim sisteminize uygun komutları **sırayla** çalıştırın. Paket kurulumu birkaç dakika sürebilir; komut tamamlanıp terminal yeniden giriş bekleyene kadar bekleyin.
+
+**Windows / PowerShell:**
+
+```powershell
+python -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+```
+
+**Linux / macOS:**
+
+```bash
+python3 -m venv .venv
+./.venv/bin/python -m pip install -r requirements.txt
+```
+
+`.venv`, projenin Python paketlerini ayrı tutan klasördür. Komutlar bu klasördeki Python'u doğrudan kullandığı için ayrıca ortam etkinleştirme komutu veya PowerShell yürütme politikası değişikliği gerekmez. [Python sanal ortam belgesi](https://docs.python.org/3/library/venv.html).
+
+### 4. Uygulamayı başlatın
+
+**Windows / PowerShell:**
+
+```powershell
+.\.venv\Scripts\python.exe -m uvicorn api:app --host 127.0.0.1 --port 8000
+```
+
+**Linux / macOS:**
+
+```bash
+./.venv/bin/python -m uvicorn api:app --host 127.0.0.1 --port 8000
+```
+
+Terminalde şu satırları gördüğünüzde uygulama hazırdır:
+
+```text
+Application startup complete.
+Uvicorn running on http://127.0.0.1:8000
+```
+
+**Bu terminali açık bırakın.** Sunucu çalışırken terminalin yeni komut beklememesi normaldir.
+
+### 5. Siteyi açın ve ilk analizi yapın
+
+1. Sunucuyu başlattığınız bilgisayarda tarayıcıyı açın.
+2. Adres çubuğuna **http://127.0.0.1:8000** yazın veya [uygulamayı aç](http://127.0.0.1:8000) bağlantısına tıklayın.
+3. Soldaki **Örnek EKG ile dene** düğmesine basın. Kendi EKG dosyanız olmadan örnek veriyle analiz yapılır.
+4. **Analiz tamamlandı.** mesajını, ham/filtreli EKG grafiğini ve frekans içeriğini gördüğünüzde kurulum başarılıdır.
+5. **Yöntem karşılaştırması → Uygulanacak yöntem** listesinden örneğin `bant gecirgen notch` seçerek filtrenin etkisini inceleyin.
+
+**Otomatik modda iki çizginin aynı olması beklenen davranıştır:** mevcut model otomatik filtre seçimi için doğrulamayı geçmediğinden ham sinyal korunur. Bir filtreyi elle seçtiğinizde o filtre gerçekten uygulanır. Ayrıntılar aşağıdaki model değerlendirmesindedir.
+
+`index.html` dosyasına çift tıklamak Python sunucusunu başlatmaz. Analiz için yukarıdaki HTTP adresini kullanın.
+
+### 6. Kendi EKG dosyanızı analiz edin
+
+1. **EKG dosyası** alanından CSV/TXT dosyanızı seçin. Dosya önizlemesinin yüklenmesini bekleyin; ardından **Analiz et** düğmesi etkinleşir.
+2. **EKG sütunu** alanında sinyalin bulunduğu sütunu seçin. Varsa **Zaman sütunu** alanında saniye cinsindeki zaman sütununu seçin; yoksa `Yok` olarak bırakın.
+3. **Örnekleme (Hz)** alanına kaydın gerçek örnekleme hızını girin. Zaman sütunu seçilirse hız tahmin edilir; yine de kontrol edin. EKG birimini `mV`, `µV`, `V` veya bilinmiyorsa `a.u.` olarak belirtin.
+4. Eşzamanlı şebeke/hareket sensörü ölçümünüz yoksa **Gürültü referansı** alanını `Yok` olarak bırakın. İkinci EKG derivasyonunu gürültü referansı olarak seçmeyin.
+5. **Analiz başlangıcı** için örneğin `0` yazıp **Analiz et** düğmesine basın. Seçilen başlangıçtan itibaren en fazla 10 saniye işlenir; en az 4 saniyelik veri gerekir.
+6. Filtreyi yöntem listesinden seçin. Grafikte 2/5/10 saniyelik görünüm ve kaydırmayı kullanarak değişimi inceleyin.
+7. **Seçili pencereyi indir · CSV** ile ham/filtreli örnekleri, **Analiz kaydını indir · JSON** ile yöntem ve ölçüm bilgilerini kaydedin. CSV tüm kaydı değil, işlenen pencereyi içerir; grafik seyreltmesi dosyaya uygulanmaz.
+
+### 7. Durdurun ve daha sonra yeniden açın
+
+Durdurmak için sunucunun çalıştığı terminalde **Ctrl+C** tuşlarına basın.
+
+Bir sonraki kullanımda paketleri tekrar kurmanız gerekmez. Proje klasöründe terminal açıp **4. adımdaki işletim sisteminize uygun başlatma komutunu** çalıştırın; ardından tarayıcıdan aynı adrese gidin.
+
+Linux/macOS'ta kısa yol olarak şunu da kullanabilirsiniz:
+
+```bash
+bash baslat.sh
+```
+
+Bu betik varsa projenin `.venv` ortamını kullanır. `bash` ile çalıştırmak, ZIP ile indirilmiş dosyada çalıştırma izni gerektirmez.
+
+## Sık karşılaşılan sorunlar
+
+| Sorun | Çözüm |
+|---|---|
+| Sayfa açılmıyor / bağlantı reddedildi | 4. adımdaki sunucu komutunu çalıştırın. Terminalde `Application startup complete` görünmeli. Terminali kapattıysanız sunucuyu yeniden başlatın. |
+| Adres `file:///.../index.html` ile başlıyor | Sunucuyu başlatıp tarayıcıda `http://127.0.0.1:8000` adresine geçin. |
+| Analiz et düğmesi pasif | Önce bir dosya seçip önizlemenin yüklenmesini bekleyin veya **Örnek EKG ile dene** düğmesini kullanın. Gösterilen hata varsa önce onu düzeltin. |
+| `No module named uvicorn` | 3. adımdaki paket kurulumunu tamamlayın ve başlatırken `.venv` içindeki Python'u kullanın. |
+| `requirements.txt` bulunamadı / `Could not import module "api"` | Yanlış klasördesiniz. Terminalde `api.py` ve `requirements.txt` bulunan proje klasörüne geçin. |
+| `.venv` oluşturulurken `venv` veya `ensurepip` bulunamadı | Python kurulumunuzun sanal ortam desteği eksik. İşletim sisteminizin Python/venv paketini kurduktan sonra 3. adımı tekrar uygulayın. |
+| `Address already in use` / port 8000 kullanımda | Önce mevcut `http://127.0.0.1:8000` adresini kontrol edin; uygulama zaten açık olabilir. Farklı port gerekiyorsa başlatma komutundaki `--port 8000` bölümünü `--port 8001` yapıp `http://127.0.0.1:8001` adresini açın. |
+| Zaman sütunu ile örnekleme hızı uyuşmuyor | Zamanın saniye cinsinden olduğunu kontrol edin ve kaydın gerçek Hz değerini girin. |
+| Ham ve filtreli grafik aynı | Otomatik mod ham sinyali korur. Etkiyi görmek için **Uygulanacak yöntem** listesinden bir filtreyi elle seçin. |
+
+Sorun sürerse kullandığınız işletim sistemini, Python sürümünü ve terminaldeki hata mesajını [GitHub Issues](https://github.com/alicenap1/ekg_filtre_danismani/issues) üzerinden paylaşabilirsiniz. Kişisel EKG dosyalarını herkese açık hata bildirimine eklemeyin.
 
 ## Girdi ve hesaplama sınırları
 
@@ -60,6 +177,8 @@ Kaynak kayıtların kendi gürültüsü olabilir. Referans ön filtrelenmedi; ö
 Ayrıntılar: [değişiklik ve doğrulama raporu](inceleme/UYGULAMA_RAPORU.md), [makine okunabilir sonuç](ciktilar/yeniden_egitim/sonuc.json), [kaynak manifesti](ciktilar/yeniden_egitim/veri_manifest.json).
 
 ## Yeniden eğitim ve test
+
+Bu bölüm geliştiriciler içindir; siteyi kullanmak için gerekli değildir. Aşağıdaki komutlarda `python` yerine Windows'ta `.\.venv\Scripts\python.exe`, Linux/macOS'ta `./.venv/bin/python` kullanın. JavaScript kontrolleri için ayrıca Node.js kurulu olmalıdır.
 
 ```bash
 python -m pip install -r requirements-egitim.txt
